@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-22 14:39 (เวลาไทย)",
+  "generated_at": "2026-11-29 15:11 (เวลาไทย)",
   "period": "2y",
   "entry_score": 60,
   "max_hold_days": 20,
@@ -8,22 +8,33 @@
   "cost_roundtrip_pct": 0.5,
   "caveat": "หักต้นทุนไป-กลับแล้ว · ทดสอบบนหุ้นในลิสต์ปัจจุบัน (มี survivorship bias) · อดีตไม่การันตีอนาคต",
   "overall": {
-    "total_trades": 6443,
-    "overall_win_rate": 46.3,
-    "avg_return_per_trade": 0.15,
+    "total_trades": 6384,
+    "overall_win_rate": 46.7,
+    "avg_return_per_trade": 0.18,
     "stocks_tested": 265
   },
   "results": [
     {
       "ticker": "MU",
       "name": "MU",
-      "trades": 46,
-      "win_rate": 65.2,
-      "avg_return": 3.59,
-      "total_return": 337.2,
+      "trades": 44,
+      "win_rate": 63.6,
+      "avg_return": 3.32,
+      "total_return": 264.6,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 5.1
+      "avg_hold": 5.3
+    },
+    {
+      "ticker": "TER",
+      "name": "TER",
+      "trades": 40,
+      "win_rate": 62.5,
+      "avg_return": 3.03,
+      "total_return": 190.4,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 5.7
     },
     {
       "ticker": "WDC",
@@ -34,18 +45,7 @@
       "total_return": 181.3,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 4.7
-    },
-    {
-      "ticker": "TER",
-      "name": "TER",
-      "trades": 41,
-      "win_rate": 61.0,
-      "avg_return": 2.78,
-      "total_return": 168.6,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 5.7
+      "avg_hold": 4.5
     },
     {
       "ticker": "DELTA.BK",
@@ -56,7 +56,7 @@
       "total_return": 137.9,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 6.3
+      "avg_hold": 6.2
     },
     {
       "ticker": "PTTGC.BK",
@@ -70,26 +70,15 @@
       "avg_hold": 10.3
     },
     {
-      "ticker": "SJWD.BK",
-      "name": "SJWD",
-      "trades": 22,
-      "win_rate": 68.2,
-      "avg_return": 3.36,
-      "total_return": 96.7,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 12.2
-    },
-    {
       "ticker": "SPRC.BK",
       "name": "SPRC",
       "trades": 27,
       "win_rate": 63.0,
-      "avg_return": 2.69,
-      "total_return": 90.7,
+      "avg_return": 2.8,
+      "total_return": 96.0,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 10.5
+      "avg_hold": 10.4
     },
     {
       "ticker": "IRPC.BK",
@@ -103,6 +92,17 @@
       "avg_hold": 6.2
     },
     {
+      "ticker": "SJWD.BK",
+      "name": "SJWD",
+      "trades": 22,
+      "win_rate": 63.6,
+      "avg_return": 3.13,
+      "total_return": 86.9,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 12.4
+    },
+    {
       "ticker": "STX",
       "name": "STX",
       "trades": 44,
@@ -111,18 +111,29 @@
       "total_return": 85.7,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 5.1
+      "avg_hold": 5.0
     },
     {
-      "ticker": "CRC.BK",
-      "name": "CRC",
-      "trades": 24,
-      "win_rate": 62.5,
-      "avg_return": 2.48,
-      "total_return": 68.0,
+      "ticker": "TOP.BK",
+      "name": "TOP",
+      "trades": 26,
+      "win_rate": 57.7,
+      "avg_return": 2.35,
+      "total_return": 68.9,
       "best": 9.5,
       "worst": -7.5,
       "avg_hold": 10.2
+    },
+    {
+      "ticker": "HANA.BK",
+      "name": "HANA",
+      "trades": 36,
+      "win_rate": 55.6,
+      "avg_return": 1.8,
+      "total_return": 68.3,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 6.3
     },
     {
       "ticker": "CAT",
@@ -136,6 +147,17 @@
       "avg_hold": 13.0
     },
     {
+      "ticker": "M.BK",
+      "name": "M",
+      "trades": 20,
+      "win_rate": 55.0,
+      "avg_return": 2.84,
+      "total_return": 66.4,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 10.4
+    },
+    {
       "ticker": "COM7.BK",
       "name": "COM7",
       "trades": 20,
@@ -145,6 +167,28 @@
       "best": 9.5,
       "worst": -7.5,
       "avg_hold": 12.6
+    },
+    {
+      "ticker": "CRC.BK",
+      "name": "CRC",
+      "trades": 24,
+      "win_rate": 62.5,
+      "avg_return": 2.36,
+      "total_return": 63.4,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 10.2
+    },
+    {
+      "ticker": "TGT",
+      "name": "TGT",
+      "trades": 22,
+      "win_rate": 59.1,
+      "avg_return": 2.48,
+      "total_return": 63.1,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 13.9
     },
     {
       "ticker": "THANI.BK",
@@ -158,48 +202,26 @@
       "avg_hold": 10.6
     },
     {
-      "ticker": "TGT",
-      "name": "TGT",
-      "trades": 22,
-      "win_rate": 54.5,
-      "avg_return": 2.31,
-      "total_return": 57.3,
+      "ticker": "RKLB",
+      "name": "RKLB",
+      "trades": 48,
+      "win_rate": 52.1,
+      "avg_return": 1.35,
+      "total_return": 60.9,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 13.7
+      "avg_hold": 3.3
     },
     {
-      "ticker": "TOP.BK",
-      "name": "TOP",
-      "trades": 26,
-      "win_rate": 57.7,
-      "avg_return": 2.04,
-      "total_return": 56.6,
+      "ticker": "ERW.BK",
+      "name": "ERW",
+      "trades": 24,
+      "win_rate": 54.2,
+      "avg_return": 2.16,
+      "total_return": 55.5,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 10.5
-    },
-    {
-      "ticker": "M.BK",
-      "name": "M",
-      "trades": 21,
-      "win_rate": 52.4,
-      "avg_return": 2.43,
-      "total_return": 56.6,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 10.0
-    },
-    {
-      "ticker": "HANA.BK",
-      "name": "HANA",
-      "trades": 36,
-      "win_rate": 52.8,
-      "avg_return": 1.53,
-      "total_return": 53.3,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 6.3
+      "avg_hold": 9.6
     },
     {
       "ticker": "ELF",
@@ -213,48 +235,15 @@
       "avg_hold": 7.1
     },
     {
-      "ticker": "KKP.BK",
-      "name": "KKP",
-      "trades": 24,
-      "win_rate": 58.3,
-      "avg_return": 1.93,
-      "total_return": 50.1,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 13.2
-    },
-    {
-      "ticker": "TMO",
-      "name": "TMO",
-      "trades": 16,
-      "win_rate": 68.8,
-      "avg_return": 2.76,
-      "total_return": 49.4,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 15.0
-    },
-    {
-      "ticker": "LRCX",
-      "name": "LRCX",
-      "trades": 37,
-      "win_rate": 54.1,
-      "avg_return": 1.43,
-      "total_return": 49.3,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 6.6
-    },
-    {
-      "ticker": "RKLB",
-      "name": "RKLB",
+      "ticker": "MRVL",
+      "name": "MRVL",
       "trades": 49,
       "win_rate": 51.0,
       "avg_return": 1.17,
       "total_return": 48.9,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 3.3
+      "avg_hold": 4.3
     },
     {
       "ticker": "GUNKUL.BK",
@@ -268,15 +257,37 @@
       "avg_hold": 11.0
     },
     {
-      "ticker": "ERW.BK",
-      "name": "ERW",
-      "trades": 25,
-      "win_rate": 52.0,
-      "avg_return": 1.78,
-      "total_return": 43.8,
+      "ticker": "RCL.BK",
+      "name": "RCL",
+      "trades": 24,
+      "win_rate": 62.5,
+      "avg_return": 1.89,
+      "total_return": 48.4,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 9.4
+      "avg_hold": 13.8
+    },
+    {
+      "ticker": "TMO",
+      "name": "TMO",
+      "trades": 17,
+      "win_rate": 64.7,
+      "avg_return": 2.46,
+      "total_return": 46.0,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 14.2
+    },
+    {
+      "ticker": "XOM",
+      "name": "XOM",
+      "trades": 20,
+      "win_rate": 60.0,
+      "avg_return": 2.09,
+      "total_return": 45.9,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 16.1
     },
     {
       "ticker": "SINGER.BK",
@@ -288,6 +299,28 @@
       "best": 9.5,
       "worst": -7.5,
       "avg_hold": 6.7
+    },
+    {
+      "ticker": "CENTEL.BK",
+      "name": "CENTEL",
+      "trades": 26,
+      "win_rate": 57.7,
+      "avg_return": 1.65,
+      "total_return": 42.6,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 11.9
+    },
+    {
+      "ticker": "KKP.BK",
+      "name": "KKP",
+      "trades": 24,
+      "win_rate": 58.3,
+      "avg_return": 1.71,
+      "total_return": 42.0,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 13.4
     },
     {
       "ticker": "RTX",
@@ -314,24 +347,35 @@
     {
       "ticker": "OSP.BK",
       "name": "OSP",
-      "trades": 20,
-      "win_rate": 60.0,
-      "avg_return": 2.02,
-      "total_return": 41.6,
+      "trades": 21,
+      "win_rate": 57.1,
+      "avg_return": 1.81,
+      "total_return": 38.3,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 13.9
+      "avg_hold": 13.4
     },
     {
-      "ticker": "MRVL",
-      "name": "MRVL",
-      "trades": 50,
-      "win_rate": 50.0,
-      "avg_return": 1.0,
-      "total_return": 37.7,
+      "ticker": "LOW",
+      "name": "LOW",
+      "trades": 13,
+      "win_rate": 69.2,
+      "avg_return": 2.64,
+      "total_return": 37.3,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 4.3
+      "avg_hold": 16.4
+    },
+    {
+      "ticker": "LRCX",
+      "name": "LRCX",
+      "trades": 36,
+      "win_rate": 52.8,
+      "avg_return": 1.21,
+      "total_return": 36.4,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 6.6
     },
     {
       "ticker": "AMD",
@@ -343,28 +387,6 @@
       "best": 9.5,
       "worst": -7.5,
       "avg_hold": 5.4
-    },
-    {
-      "ticker": "INTC",
-      "name": "INTC",
-      "trades": 48,
-      "win_rate": 50.0,
-      "avg_return": 1.0,
-      "total_return": 35.9,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 4.3
-    },
-    {
-      "ticker": "RCL.BK",
-      "name": "RCL",
-      "trades": 25,
-      "win_rate": 56.0,
-      "avg_return": 1.43,
-      "total_return": 34.6,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 13.9
     },
     {
       "ticker": "DDOG",
@@ -389,28 +411,6 @@
       "avg_hold": 10.4
     },
     {
-      "ticker": "XOM",
-      "name": "XOM",
-      "trades": 21,
-      "win_rate": 57.1,
-      "avg_return": 1.59,
-      "total_return": 33.8,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 16.0
-    },
-    {
-      "ticker": "CELH",
-      "name": "CELH",
-      "trades": 31,
-      "win_rate": 51.6,
-      "avg_return": 1.27,
-      "total_return": 32.7,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 6.5
-    },
-    {
       "ticker": "KCE.BK",
       "name": "KCE",
       "trades": 33,
@@ -420,28 +420,6 @@
       "best": 9.5,
       "worst": -7.5,
       "avg_hold": 6.6
-    },
-    {
-      "ticker": "BGRIM.BK",
-      "name": "BGRIM",
-      "trades": 27,
-      "win_rate": 51.9,
-      "avg_return": 1.34,
-      "total_return": 32.0,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 10.0
-    },
-    {
-      "ticker": "JNJ",
-      "name": "JNJ",
-      "trades": 18,
-      "win_rate": 55.6,
-      "avg_return": 1.73,
-      "total_return": 31.2,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 16.4
     },
     {
       "ticker": "JMT.BK",
@@ -466,17 +444,6 @@
       "avg_hold": 3.1
     },
     {
-      "ticker": "KO",
-      "name": "KO",
-      "trades": 18,
-      "win_rate": 61.1,
-      "avg_return": 1.54,
-      "total_return": 30.4,
-      "best": 9.5,
-      "worst": -4.57,
-      "avg_hold": 19.6
-    },
-    {
       "ticker": "SAWAD.BK",
       "name": "SAWAD",
       "trades": 20,
@@ -485,95 +452,117 @@
       "total_return": 30.2,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 9.5
+      "avg_hold": 9.4
     },
     {
-      "ticker": "KBANK.BK",
-      "name": "KBANK",
-      "trades": 18,
-      "win_rate": 66.7,
-      "avg_return": 1.56,
-      "total_return": 28.5,
+      "ticker": "AAPL",
+      "name": "AAPL",
+      "trades": 19,
+      "win_rate": 68.4,
+      "avg_return": 1.55,
+      "total_return": 29.3,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 17.3
+      "avg_hold": 15.6
     },
     {
-      "ticker": "LOW",
-      "name": "LOW",
-      "trades": 13,
-      "win_rate": 69.2,
-      "avg_return": 2.09,
+      "ticker": "CVX",
+      "name": "CVX",
+      "trades": 20,
+      "win_rate": 60.0,
+      "avg_return": 1.44,
       "total_return": 28.2,
       "best": 9.5,
       "worst": -7.5,
       "avg_hold": 16.1
     },
     {
-      "ticker": "LLY",
-      "name": "LLY",
-      "trades": 25,
-      "win_rate": 56.0,
-      "avg_return": 1.3,
-      "total_return": 28.0,
+      "ticker": "GPSC.BK",
+      "name": "GPSC",
+      "trades": 22,
+      "win_rate": 54.5,
+      "avg_return": 1.4,
+      "total_return": 26.7,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 11.7
-    },
-    {
-      "ticker": "TTB.BK",
-      "name": "TTB",
-      "trades": 17,
-      "win_rate": 52.9,
-      "avg_return": 1.53,
-      "total_return": 27.1,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 18.3
+      "avg_hold": 11.9
     },
     {
       "ticker": "KTB.BK",
       "name": "KTB",
       "trades": 23,
       "win_rate": 52.2,
-      "avg_return": 1.16,
-      "total_return": 25.0,
+      "avg_return": 1.21,
+      "total_return": 26.5,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 15.0
+      "avg_hold": 15.5
     },
     {
-      "ticker": "AMATA.BK",
-      "name": "AMATA",
-      "trades": 23,
-      "win_rate": 52.2,
-      "avg_return": 1.22,
+      "ticker": "KBANK.BK",
+      "name": "KBANK",
+      "trades": 19,
+      "win_rate": 63.2,
+      "avg_return": 1.39,
+      "total_return": 26.3,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 16.6
+    },
+    {
+      "ticker": "AXP",
+      "name": "AXP",
+      "trades": 17,
+      "win_rate": 47.1,
+      "avg_return": 1.62,
+      "total_return": 26.2,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 15.6
+    },
+    {
+      "ticker": "IVL.BK",
+      "name": "IVL",
+      "trades": 21,
+      "win_rate": 52.4,
+      "avg_return": 1.39,
+      "total_return": 24.9,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 9.8
+    },
+    {
+      "ticker": "INTC",
+      "name": "INTC",
+      "trades": 47,
+      "win_rate": 48.9,
+      "avg_return": 0.82,
       "total_return": 24.1,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 10.5
+      "avg_hold": 4.3
     },
     {
-      "ticker": "AAPL",
-      "name": "AAPL",
-      "trades": 19,
-      "win_rate": 63.2,
-      "avg_return": 1.31,
-      "total_return": 23.5,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 15.7
-    },
-    {
-      "ticker": "GPSC.BK",
-      "name": "GPSC",
-      "trades": 23,
-      "win_rate": 52.2,
-      "avg_return": 1.22,
+      "ticker": "BGRIM.BK",
+      "name": "BGRIM",
+      "trades": 27,
+      "win_rate": 51.9,
+      "avg_return": 1.09,
       "total_return": 23.0,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 11.3
+      "avg_hold": 10.1
+    },
+    {
+      "ticker": "BH.BK",
+      "name": "BH",
+      "trades": 17,
+      "win_rate": 58.8,
+      "avg_return": 1.41,
+      "total_return": 23.0,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 15.2
     },
     {
       "ticker": "STA.BK",
@@ -584,18 +573,18 @@
       "total_return": 23.0,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 11.3
+      "avg_hold": 10.9
     },
     {
-      "ticker": "TISCO.BK",
-      "name": "TISCO",
-      "trades": 18,
-      "win_rate": 66.7,
-      "avg_return": 1.16,
-      "total_return": 22.7,
-      "best": 6.08,
-      "worst": -2.25,
-      "avg_hold": 19.0
+      "ticker": "KLAC",
+      "name": "KLAC",
+      "trades": 36,
+      "win_rate": 50.0,
+      "avg_return": 0.91,
+      "total_return": 22.8,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 7.4
     },
     {
       "ticker": "GS",
@@ -609,15 +598,26 @@
       "avg_hold": 14.7
     },
     {
-      "ticker": "BJC.BK",
-      "name": "BJC",
-      "trades": 17,
-      "win_rate": 52.9,
-      "avg_return": 1.4,
-      "total_return": 22.2,
+      "ticker": "HOOD",
+      "name": "HOOD",
+      "trades": 45,
+      "win_rate": 48.9,
+      "avg_return": 0.81,
+      "total_return": 22.6,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 15.5
+      "avg_hold": 3.8
+    },
+    {
+      "ticker": "MS",
+      "name": "MS",
+      "trades": 19,
+      "win_rate": 57.9,
+      "avg_return": 1.29,
+      "total_return": 22.5,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 15.8
     },
     {
       "ticker": "BLA.BK",
@@ -628,18 +628,7 @@
       "total_return": 22.1,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 14.4
-    },
-    {
-      "ticker": "CVX",
-      "name": "CVX",
-      "trades": 20,
-      "win_rate": 60.0,
-      "avg_return": 1.19,
-      "total_return": 22.0,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 16.4
+      "avg_hold": 14.2
     },
     {
       "ticker": "ANET",
@@ -653,6 +642,17 @@
       "avg_hold": 7.3
     },
     {
+      "ticker": "BJC.BK",
+      "name": "BJC",
+      "trades": 18,
+      "win_rate": 50.0,
+      "avg_return": 1.28,
+      "total_return": 21.3,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 14.7
+    },
+    {
       "ticker": "JPM",
       "name": "JPM",
       "trades": 18,
@@ -662,6 +662,17 @@
       "best": 9.5,
       "worst": -7.5,
       "avg_hold": 18.3
+    },
+    {
+      "ticker": "CELH",
+      "name": "CELH",
+      "trades": 30,
+      "win_rate": 50.0,
+      "avg_return": 1.0,
+      "total_return": 21.2,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 6.5
     },
     {
       "ticker": "UNH",
@@ -675,48 +686,37 @@
       "avg_hold": 12.7
     },
     {
-      "ticker": "CENTEL.BK",
-      "name": "CENTEL",
-      "trades": 26,
-      "win_rate": 53.8,
-      "avg_return": 1.0,
-      "total_return": 20.4,
+      "ticker": "JNJ",
+      "name": "JNJ",
+      "trades": 18,
+      "win_rate": 50.0,
+      "avg_return": 1.27,
+      "total_return": 21.0,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 11.9
+      "avg_hold": 15.8
     },
     {
-      "ticker": "GULF.BK",
-      "name": "GULF",
-      "trades": 14,
-      "win_rate": 57.1,
-      "avg_return": 1.54,
-      "total_return": 20.4,
+      "ticker": "LLY",
+      "name": "LLY",
+      "trades": 24,
+      "win_rate": 54.2,
+      "avg_return": 1.09,
+      "total_return": 20.9,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 15.1
+      "avg_hold": 12.3
     },
     {
-      "ticker": "AXP",
-      "name": "AXP",
-      "trades": 17,
-      "win_rate": 47.1,
-      "avg_return": 1.35,
-      "total_return": 20.3,
+      "ticker": "TQM.BK",
+      "name": "TQM",
+      "trades": 18,
+      "win_rate": 55.6,
+      "avg_return": 1.26,
+      "total_return": 19.8,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 15.4
-    },
-    {
-      "ticker": "WHAUP.BK",
-      "name": "WHAUP",
-      "trades": 19,
-      "win_rate": 52.6,
-      "avg_return": 1.28,
-      "total_return": 20.0,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 14.5
+      "avg_hold": 13.4
     },
     {
       "ticker": "SCC.BK",
@@ -730,37 +730,15 @@
       "avg_hold": 12.7
     },
     {
-      "ticker": "WHA.BK",
-      "name": "WHA",
-      "trades": 20,
-      "win_rate": 60.0,
-      "avg_return": 1.13,
-      "total_return": 19.0,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 13.2
-    },
-    {
-      "ticker": "BH.BK",
-      "name": "BH",
-      "trades": 17,
-      "win_rate": 58.8,
-      "avg_return": 1.22,
-      "total_return": 18.8,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 15.2
-    },
-    {
-      "ticker": "TQM.BK",
-      "name": "TQM",
+      "ticker": "KO",
+      "name": "KO",
       "trades": 18,
-      "win_rate": 55.6,
-      "avg_return": 1.2,
-      "total_return": 18.5,
+      "win_rate": 61.1,
+      "avg_return": 1.03,
+      "total_return": 18.6,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 13.1
+      "avg_hold": 18.7
     },
     {
       "ticker": "GLOBAL.BK",
@@ -774,6 +752,28 @@
       "avg_hold": 8.1
     },
     {
+      "ticker": "TISCO.BK",
+      "name": "TISCO",
+      "trades": 18,
+      "win_rate": 66.7,
+      "avg_return": 0.94,
+      "total_return": 17.8,
+      "best": 6.08,
+      "worst": -2.47,
+      "avg_hold": 19.3
+    },
+    {
+      "ticker": "A",
+      "name": "A",
+      "trades": 20,
+      "win_rate": 55.0,
+      "avg_return": 1.02,
+      "total_return": 17.5,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 13.9
+    },
+    {
       "ticker": "OXY",
       "name": "OXY",
       "trades": 20,
@@ -782,18 +782,7 @@
       "total_return": 17.3,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 14.1
-    },
-    {
-      "ticker": "NVO",
-      "name": "NVO",
-      "trades": 21,
-      "win_rate": 57.1,
-      "avg_return": 1.04,
-      "total_return": 17.0,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 10.6
+      "avg_hold": 13.8
     },
     {
       "ticker": "RATCH.BK",
@@ -804,7 +793,29 @@
       "total_return": 16.9,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 16.5
+      "avg_hold": 16.4
+    },
+    {
+      "ticker": "EGCO.BK",
+      "name": "EGCO",
+      "trades": 19,
+      "win_rate": 68.4,
+      "avg_return": 0.96,
+      "total_return": 16.8,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 16.0
+    },
+    {
+      "ticker": "AMATA.BK",
+      "name": "AMATA",
+      "trades": 23,
+      "win_rate": 52.2,
+      "avg_return": 0.97,
+      "total_return": 16.8,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 10.6
     },
     {
       "ticker": "GFPT.BK",
@@ -815,40 +826,18 @@
       "total_return": 16.6,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 17.3
+      "avg_hold": 17.1
     },
     {
-      "ticker": "A",
-      "name": "A",
-      "trades": 19,
-      "win_rate": 57.9,
-      "avg_return": 1.03,
-      "total_return": 16.4,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 14.5
-    },
-    {
-      "ticker": "ALAB",
-      "name": "ALAB",
-      "trades": 50,
-      "win_rate": 48.0,
-      "avg_return": 0.66,
-      "total_return": 16.3,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 2.9
-    },
-    {
-      "ticker": "TXN",
-      "name": "TXN",
-      "trades": 24,
+      "ticker": "TOA.BK",
+      "name": "TOA",
+      "trades": 20,
       "win_rate": 50.0,
-      "avg_return": 0.95,
-      "total_return": 16.3,
+      "avg_return": 1.04,
+      "total_return": 16.5,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 9.6
+      "avg_hold": 12.2
     },
     {
       "ticker": "MRK",
@@ -862,48 +851,37 @@
       "avg_hold": 17.4
     },
     {
-      "ticker": "EGCO.BK",
-      "name": "EGCO",
-      "trades": 19,
-      "win_rate": 63.2,
-      "avg_return": 0.92,
-      "total_return": 15.9,
+      "ticker": "WHA.BK",
+      "name": "WHA",
+      "trades": 20,
+      "win_rate": 60.0,
+      "avg_return": 0.96,
+      "total_return": 14.9,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 13.2
+    },
+    {
+      "ticker": "V",
+      "name": "V",
+      "trades": 17,
+      "win_rate": 52.9,
+      "avg_return": 1.0,
+      "total_return": 14.7,
       "best": 9.5,
       "worst": -7.5,
       "avg_hold": 15.9
     },
     {
-      "ticker": "IVL.BK",
-      "name": "IVL",
-      "trades": 22,
-      "win_rate": 50.0,
-      "avg_return": 0.99,
-      "total_return": 15.5,
+      "ticker": "GULF.BK",
+      "name": "GULF",
+      "trades": 14,
+      "win_rate": 57.1,
+      "avg_return": 1.18,
+      "total_return": 14.3,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 9.5
-    },
-    {
-      "ticker": "BA.BK",
-      "name": "BA",
-      "trades": 22,
-      "win_rate": 54.5,
-      "avg_return": 0.89,
-      "total_return": 15.5,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 11.5
-    },
-    {
-      "ticker": "AP.BK",
-      "name": "AP",
-      "trades": 18,
-      "win_rate": 55.6,
-      "avg_return": 0.96,
-      "total_return": 15.3,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 16.2
+      "avg_hold": 15.3
     },
     {
       "ticker": "PTG.BK",
@@ -914,40 +892,29 @@
       "total_return": 13.7,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 14.9
-    },
-    {
-      "ticker": "KLAC",
-      "name": "KLAC",
-      "trades": 37,
-      "win_rate": 48.6,
-      "avg_return": 0.68,
-      "total_return": 13.6,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 7.4
-    },
-    {
-      "ticker": "MS",
-      "name": "MS",
-      "trades": 20,
-      "win_rate": 55.0,
-      "avg_return": 0.85,
-      "total_return": 13.3,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 15.2
+      "avg_hold": 14.7
     },
     {
       "ticker": "BEM.BK",
       "name": "BEM",
       "trades": 17,
       "win_rate": 52.9,
-      "avg_return": 1.02,
-      "total_return": 12.9,
+      "avg_return": 1.04,
+      "total_return": 13.2,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 13.5
+      "avg_hold": 13.8
+    },
+    {
+      "ticker": "DMT.BK",
+      "name": "DMT",
+      "trades": 17,
+      "win_rate": 70.6,
+      "avg_return": 0.78,
+      "total_return": 13.1,
+      "best": 5.21,
+      "worst": -6.81,
+      "avg_hold": 19.0
     },
     {
       "ticker": "AWC.BK",
@@ -991,40 +958,73 @@
       "total_return": 9.7,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 16.9
+      "avg_hold": 16.7
     },
     {
       "ticker": "COP",
       "name": "COP",
       "trades": 24,
       "win_rate": 50.0,
-      "avg_return": 0.65,
+      "avg_return": 0.67,
+      "total_return": 9.7,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 12.8
+    },
+    {
+      "ticker": "ILM.BK",
+      "name": "ILM",
+      "trades": 17,
+      "win_rate": 58.8,
+      "avg_return": 0.66,
       "total_return": 9.1,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 12.9
+      "avg_hold": 16.5
     },
     {
-      "ticker": "DMT.BK",
-      "name": "DMT",
-      "trades": 17,
-      "win_rate": 64.7,
-      "avg_return": 0.56,
-      "total_return": 8.9,
-      "best": 5.21,
-      "worst": -7.5,
-      "avg_hold": 19.2
-    },
-    {
-      "ticker": "SCB.BK",
-      "name": "SCB",
-      "trades": 18,
-      "win_rate": 55.6,
-      "avg_return": 0.51,
-      "total_return": 8.0,
+      "ticker": "AEONTS.BK",
+      "name": "AEONTS",
+      "trades": 13,
+      "win_rate": 46.2,
+      "avg_return": 0.81,
+      "total_return": 8.4,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 19.5
+      "avg_hold": 17.1
+    },
+    {
+      "ticker": "ABBV",
+      "name": "ABBV",
+      "trades": 21,
+      "win_rate": 33.3,
+      "avg_return": 0.52,
+      "total_return": 7.9,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 15.9
+    },
+    {
+      "ticker": "ORCL",
+      "name": "ORCL",
+      "trades": 25,
+      "win_rate": 48.0,
+      "avg_return": 0.66,
+      "total_return": 7.8,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 5.6
+    },
+    {
+      "ticker": "TTB.BK",
+      "name": "TTB",
+      "trades": 18,
+      "win_rate": 50.0,
+      "avg_return": 0.56,
+      "total_return": 7.7,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 16.9
     },
     {
       "ticker": "STGT.BK",
@@ -1038,59 +1038,103 @@
       "avg_hold": 11.4
     },
     {
-      "ticker": "AEONTS.BK",
-      "name": "AEONTS",
-      "trades": 13,
-      "win_rate": 46.2,
-      "avg_return": 0.75,
-      "total_return": 7.5,
+      "ticker": "CRWD",
+      "name": "CRWD",
+      "trades": 31,
+      "win_rate": 48.4,
+      "avg_return": 0.57,
+      "total_return": 7.7,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 16.7
+      "avg_hold": 7.6
     },
     {
-      "ticker": "V",
-      "name": "V",
-      "trades": 17,
+      "ticker": "ALAB",
+      "name": "ALAB",
+      "trades": 51,
       "win_rate": 47.1,
-      "avg_return": 0.61,
-      "total_return": 7.3,
+      "avg_return": 0.5,
+      "total_return": 7.6,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 15.7
+      "avg_hold": 2.9
+    },
+    {
+      "ticker": "ZS",
+      "name": "ZS",
+      "trades": 27,
+      "win_rate": 51.9,
+      "avg_return": 0.58,
+      "total_return": 7.4,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 6.7
+    },
+    {
+      "ticker": "SCB.BK",
+      "name": "SCB",
+      "trades": 19,
+      "win_rate": 52.6,
+      "avg_return": 0.44,
+      "total_return": 7.1,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 18.7
+    },
+    {
+      "ticker": "WHAUP.BK",
+      "name": "WHAUP",
+      "trades": 19,
+      "win_rate": 47.4,
+      "avg_return": 0.68,
+      "total_return": 6.9,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 14.6
+    },
+    {
+      "ticker": "PLANB.BK",
+      "name": "PLANB",
+      "trades": 26,
+      "win_rate": 46.2,
+      "avg_return": 0.6,
+      "total_return": 6.8,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 7.9
+    },
+    {
+      "ticker": "NVO",
+      "name": "NVO",
+      "trades": 20,
+      "win_rate": 55.0,
+      "avg_return": 0.61,
+      "total_return": 6.8,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 11.2
     },
     {
       "ticker": "TIDLOR.BK",
       "name": "TIDLOR",
       "trades": 16,
       "win_rate": 50.0,
-      "avg_return": 0.69,
-      "total_return": 6.9,
+      "avg_return": 0.67,
+      "total_return": 6.5,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 11.9
+      "avg_hold": 12.2
     },
     {
-      "ticker": "ILM.BK",
-      "name": "ILM",
-      "trades": 17,
-      "win_rate": 52.9,
-      "avg_return": 0.53,
-      "total_return": 6.7,
+      "ticker": "PRM.BK",
+      "name": "PRM",
+      "trades": 19,
+      "win_rate": 42.1,
+      "avg_return": 0.56,
+      "total_return": 6.4,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 16.2
-    },
-    {
-      "ticker": "TOA.BK",
-      "name": "TOA",
-      "trades": 21,
-      "win_rate": 47.6,
-      "avg_return": 0.59,
-      "total_return": 6.7,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 11.7
+      "avg_hold": 15.0
     },
     {
       "ticker": "ORI.BK",
@@ -1104,15 +1148,15 @@
       "avg_hold": 10.4
     },
     {
-      "ticker": "APP",
-      "name": "APP",
-      "trades": 36,
-      "win_rate": 47.2,
-      "avg_return": 0.53,
+      "ticker": "TXN",
+      "name": "TXN",
+      "trades": 23,
+      "win_rate": 47.8,
+      "avg_return": 0.58,
       "total_return": 6.3,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 5.1
+      "avg_hold": 9.8
     },
     {
       "ticker": "PTTEP.BK",
@@ -1123,73 +1167,18 @@
       "total_return": 5.9,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 14.8
+      "avg_hold": 14.6
     },
     {
-      "ticker": "DCC.BK",
-      "name": "DCC",
-      "trades": 14,
-      "win_rate": 57.1,
-      "avg_return": 0.57,
-      "total_return": 5.8,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 15.6
-    },
-    {
-      "ticker": "ABBV",
-      "name": "ABBV",
+      "ticker": "BA.BK",
+      "name": "BA",
       "trades": 21,
-      "win_rate": 33.3,
-      "avg_return": 0.43,
-      "total_return": 5.8,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 15.7
-    },
-    {
-      "ticker": "PRM.BK",
-      "name": "PRM",
-      "trades": 19,
-      "win_rate": 42.1,
-      "avg_return": 0.52,
-      "total_return": 5.5,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 15.2
-    },
-    {
-      "ticker": "ADVANC.BK",
-      "name": "ADVANC",
-      "trades": 17,
-      "win_rate": 52.9,
-      "avg_return": 0.42,
-      "total_return": 5.4,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 18.3
-    },
-    {
-      "ticker": "TU.BK",
-      "name": "TU",
-      "trades": 18,
-      "win_rate": 61.1,
+      "win_rate": 52.4,
       "avg_return": 0.45,
-      "total_return": 5.4,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 15.7
-    },
-    {
-      "ticker": "HOOD",
-      "name": "HOOD",
-      "trades": 47,
-      "win_rate": 46.8,
-      "avg_return": 0.46,
       "total_return": 4.9,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 3.7
+      "avg_hold": 12.1
     },
     {
       "ticker": "BTG.BK",
@@ -1200,18 +1189,62 @@
       "total_return": 4.5,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 11.1
+      "avg_hold": 10.8
     },
     {
-      "ticker": "ADI",
-      "name": "ADI",
-      "trades": 25,
-      "win_rate": 48.0,
-      "avg_return": 0.47,
+      "ticker": "LMT",
+      "name": "LMT",
+      "trades": 18,
+      "win_rate": 50.0,
+      "avg_return": 0.52,
+      "total_return": 4.5,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 12.0
+    },
+    {
+      "ticker": "AMAT",
+      "name": "AMAT",
+      "trades": 39,
+      "win_rate": 48.7,
+      "avg_return": 0.44,
+      "total_return": 4.3,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 6.1
+    },
+    {
+      "ticker": "OKTA",
+      "name": "OKTA",
+      "trades": 31,
+      "win_rate": 45.2,
+      "avg_return": 0.46,
+      "total_return": 4.2,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 7.9
+    },
+    {
+      "ticker": "TU.BK",
+      "name": "TU",
+      "trades": 18,
+      "win_rate": 61.1,
+      "avg_return": 0.38,
+      "total_return": 4.0,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 15.9
+    },
+    {
+      "ticker": "SAPPE.BK",
+      "name": "SAPPE",
+      "trades": 20,
+      "win_rate": 45.0,
+      "avg_return": 0.45,
       "total_return": 3.9,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 10.9
+      "avg_hold": 11.6
     },
     {
       "ticker": "PFE",
@@ -1225,15 +1258,81 @@
       "avg_hold": 17.6
     },
     {
-      "ticker": "LMT",
-      "name": "LMT",
-      "trades": 17,
-      "win_rate": 47.1,
-      "avg_return": 0.51,
-      "total_return": 3.9,
+      "ticker": "GE",
+      "name": "GE",
+      "trades": 23,
+      "win_rate": 52.2,
+      "avg_return": 0.41,
+      "total_return": 3.6,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 12.6
+      "avg_hold": 13.0
+    },
+    {
+      "ticker": "ADI",
+      "name": "ADI",
+      "trades": 23,
+      "win_rate": 47.8,
+      "avg_return": 0.42,
+      "total_return": 2.6,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 11.7
+    },
+    {
+      "ticker": "EA.BK",
+      "name": "EA",
+      "trades": 26,
+      "win_rate": 46.2,
+      "avg_return": 0.41,
+      "total_return": 2.3,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 8.6
+    },
+    {
+      "ticker": "AFRM",
+      "name": "AFRM",
+      "trades": 30,
+      "win_rate": 46.7,
+      "avg_return": 0.43,
+      "total_return": 2.3,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 6.4
+    },
+    {
+      "ticker": "WMT",
+      "name": "WMT",
+      "trades": 21,
+      "win_rate": 52.4,
+      "avg_return": 0.3,
+      "total_return": 2.2,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 15.2
+    },
+    {
+      "ticker": "SHOP",
+      "name": "SHOP",
+      "trades": 30,
+      "win_rate": 46.7,
+      "avg_return": 0.39,
+      "total_return": 2.0,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 8.7
+    },
+    {
+      "ticker": "HON",
+      "name": "HON",
+      "trades": 17,
+      "win_rate": 52.9,
+      "avg_return": 0.3,
+      "total_return": 1.8,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 14.9
     },
     {
       "ticker": "BCPG.BK",
@@ -1244,18 +1343,29 @@
       "total_return": 1.7,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 11.7
+      "avg_hold": 11.5
     },
     {
-      "ticker": "BCP.BK",
-      "name": "BCP",
-      "trades": 21,
-      "win_rate": 42.9,
-      "avg_return": 0.38,
-      "total_return": 1.2,
+      "ticker": "PYPL",
+      "name": "PYPL",
+      "trades": 17,
+      "win_rate": 47.1,
+      "avg_return": 0.37,
+      "total_return": 1.7,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 9.3
+      "avg_hold": 11.9
+    },
+    {
+      "ticker": "MCD",
+      "name": "MCD",
+      "trades": 16,
+      "win_rate": 56.2,
+      "avg_return": 0.21,
+      "total_return": 1.7,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 17.8
     },
     {
       "ticker": "SIRI.BK",
@@ -1280,15 +1390,37 @@
       "avg_hold": 11.9
     },
     {
-      "ticker": "CRWD",
-      "name": "CRWD",
-      "trades": 32,
-      "win_rate": 46.9,
-      "avg_return": 0.36,
+      "ticker": "RBLX",
+      "name": "RBLX",
+      "trades": 28,
+      "win_rate": 46.4,
+      "avg_return": 0.39,
       "total_return": 1.0,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 7.3
+      "avg_hold": 6.3
+    },
+    {
+      "ticker": "ADVANC.BK",
+      "name": "ADVANC",
+      "trades": 17,
+      "win_rate": 52.9,
+      "avg_return": 0.17,
+      "total_return": 0.8,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 17.9
+    },
+    {
+      "ticker": "PLTR",
+      "name": "PLTR",
+      "trades": 35,
+      "win_rate": 45.7,
+      "avg_return": 0.35,
+      "total_return": 0.7,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 6.4
     },
     {
       "ticker": "GOOG",
@@ -1302,17 +1434,6 @@
       "avg_hold": 12.1
     },
     {
-      "ticker": "EA.BK",
-      "name": "EA",
-      "trades": 26,
-      "win_rate": 42.3,
-      "avg_return": 0.34,
-      "total_return": 0.6,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 8.4
-    },
-    {
       "ticker": "TASCO.BK",
       "name": "TASCO",
       "trades": 15,
@@ -1321,95 +1442,62 @@
       "total_return": 0.6,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 17.5
+      "avg_hold": 17.9
     },
     {
-      "ticker": "TRUE.BK",
-      "name": "TRUE",
-      "trades": 21,
-      "win_rate": 42.9,
-      "avg_return": 0.22,
+      "ticker": "VRTX",
+      "name": "VRTX",
+      "trades": 19,
+      "win_rate": 52.6,
+      "avg_return": 0.19,
       "total_return": 0.5,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 14.4
+      "avg_hold": 16.3
     },
     {
-      "ticker": "CPF.BK",
-      "name": "CPF",
+      "ticker": "AP.BK",
+      "name": "AP",
       "trades": 18,
       "win_rate": 50.0,
-      "avg_return": 0.2,
-      "total_return": 0.4,
+      "avg_return": 0.16,
+      "total_return": 0.0,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 15.7
+      "avg_hold": 16.5
     },
     {
-      "ticker": "SAPPE.BK",
-      "name": "SAPPE",
-      "trades": 20,
-      "win_rate": 45.0,
-      "avg_return": 0.27,
-      "total_return": 0.1,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 11.3
-    },
-    {
-      "ticker": "ORCL",
-      "name": "ORCL",
-      "trades": 26,
+      "ticker": "RIOT",
+      "name": "RIOT",
+      "trades": 52,
       "win_rate": 46.2,
       "avg_return": 0.35,
-      "total_return": -0.2,
+      "total_return": -0.5,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 5.5
+      "avg_hold": 3.5
     },
     {
-      "ticker": "HON",
-      "name": "HON",
-      "trades": 16,
-      "win_rate": 50.0,
-      "avg_return": 0.16,
-      "total_return": -0.6,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 15.7
-    },
-    {
-      "ticker": "RBF.BK",
-      "name": "RBF",
-      "trades": 23,
-      "win_rate": 47.8,
-      "avg_return": 0.24,
+      "ticker": "CPN.BK",
+      "name": "CPN",
+      "trades": 17,
+      "win_rate": 41.2,
+      "avg_return": 0.1,
       "total_return": -0.7,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 11.5
+      "avg_hold": 18.4
     },
     {
-      "ticker": "GE",
-      "name": "GE",
-      "trades": 23,
-      "win_rate": 47.8,
-      "avg_return": 0.21,
-      "total_return": -1.0,
+      "ticker": "HD",
+      "name": "HD",
+      "trades": 15,
+      "win_rate": 53.3,
+      "avg_return": 0.12,
+      "total_return": -0.9,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 12.8
-    },
-    {
-      "ticker": "HENG.BK",
-      "name": "HENG",
-      "trades": 17,
-      "win_rate": 47.1,
-      "avg_return": 0.2,
-      "total_return": -1.2,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 12.2
+      "avg_hold": 17.1
     },
     {
       "ticker": "MEGA.BK",
@@ -1423,37 +1511,70 @@
       "avg_hold": 16.4
     },
     {
-      "ticker": "PLANB.BK",
-      "name": "PLANB",
-      "trades": 27,
-      "win_rate": 44.4,
-      "avg_return": 0.3,
-      "total_return": -1.2,
+      "ticker": "CVNA",
+      "name": "CVNA",
+      "trades": 37,
+      "win_rate": 45.9,
+      "avg_return": 0.31,
+      "total_return": -1.6,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 7.9
+      "avg_hold": 5.7
     },
     {
-      "ticker": "WMT",
-      "name": "WMT",
+      "ticker": "REGN",
+      "name": "REGN",
+      "trades": 20,
+      "win_rate": 50.0,
+      "avg_return": 0.12,
+      "total_return": -2.5,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 13.5
+    },
+    {
+      "ticker": "APP",
+      "name": "APP",
+      "trades": 35,
+      "win_rate": 45.7,
+      "avg_return": 0.27,
+      "total_return": -2.9,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 5.2
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML",
+      "trades": 29,
+      "win_rate": 51.7,
+      "avg_return": 0.18,
+      "total_return": -3.0,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 9.8
+    },
+    {
+      "ticker": "TRUE.BK",
+      "name": "TRUE",
       "trades": 21,
-      "win_rate": 47.6,
-      "avg_return": 0.1,
-      "total_return": -1.8,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 15.0
-    },
-    {
-      "ticker": "CK.BK",
-      "name": "CK",
-      "trades": 25,
-      "win_rate": 48.0,
-      "avg_return": 0.19,
+      "win_rate": 42.9,
+      "avg_return": 0.05,
       "total_return": -3.1,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 9.6
+      "avg_hold": 14.3
+    },
+    {
+      "ticker": "DCC.BK",
+      "name": "DCC",
+      "trades": 13,
+      "win_rate": 53.8,
+      "avg_return": -0.11,
+      "total_return": -3.4,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 17.0
     },
     {
       "ticker": "META",
@@ -1467,26 +1588,15 @@
       "avg_hold": 10.0
     },
     {
-      "ticker": "AMAT",
-      "name": "AMAT",
-      "trades": 40,
-      "win_rate": 47.5,
-      "avg_return": 0.24,
+      "ticker": "CMG",
+      "name": "CMG",
+      "trades": 21,
+      "win_rate": 47.6,
+      "avg_return": 0.16,
       "total_return": -3.5,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 6.0
-    },
-    {
-      "ticker": "PYPL",
-      "name": "PYPL",
-      "trades": 17,
-      "win_rate": 47.1,
-      "avg_return": 0.07,
-      "total_return": -3.5,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 11.8
+      "avg_hold": 10.0
     },
     {
       "ticker": "BLK",
@@ -1500,37 +1610,26 @@
       "avg_hold": 15.8
     },
     {
-      "ticker": "BBL.BK",
-      "name": "BBL",
-      "trades": 18,
-      "win_rate": 55.6,
-      "avg_return": -0.11,
-      "total_return": -4.2,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 17.7
-    },
-    {
-      "ticker": "ZS",
-      "name": "ZS",
-      "trades": 27,
-      "win_rate": 48.1,
-      "avg_return": 0.16,
-      "total_return": -4.5,
+      "ticker": "NET",
+      "name": "NET",
+      "trades": 36,
+      "win_rate": 44.4,
+      "avg_return": 0.24,
+      "total_return": -3.9,
       "best": 9.5,
       "worst": -7.5,
       "avg_hold": 6.8
     },
     {
-      "ticker": "ICHI.BK",
-      "name": "ICHI",
-      "trades": 19,
-      "win_rate": 47.4,
-      "avg_return": -0.03,
-      "total_return": -4.6,
+      "ticker": "RBF.BK",
+      "name": "RBF",
+      "trades": 24,
+      "win_rate": 45.8,
+      "avg_return": 0.09,
+      "total_return": -4.2,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 16.4
+      "avg_hold": 11.2
     },
     {
       "ticker": "BAC",
@@ -1544,6 +1643,17 @@
       "avg_hold": 15.2
     },
     {
+      "ticker": "SBUX",
+      "name": "SBUX",
+      "trades": 18,
+      "win_rate": 44.4,
+      "avg_return": -0.07,
+      "total_return": -5.0,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 16.2
+    },
+    {
       "ticker": "SPALI.BK",
       "name": "SPALI",
       "trades": 18,
@@ -1555,26 +1665,15 @@
       "avg_hold": 15.5
     },
     {
-      "ticker": "AFRM",
-      "name": "AFRM",
-      "trades": 31,
-      "win_rate": 45.2,
-      "avg_return": 0.18,
-      "total_return": -5.3,
+      "ticker": "BBL.BK",
+      "name": "BBL",
+      "trades": 18,
+      "win_rate": 55.6,
+      "avg_return": -0.2,
+      "total_return": -5.8,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 6.3
-    },
-    {
-      "ticker": "SHOP",
-      "name": "SHOP",
-      "trades": 31,
-      "win_rate": 45.2,
-      "avg_return": 0.14,
-      "total_return": -5.7,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 8.6
+      "avg_hold": 17.2
     },
     {
       "ticker": "GOOGL",
@@ -1610,28 +1709,6 @@
       "avg_hold": 16.5
     },
     {
-      "ticker": "MC.BK",
-      "name": "MC",
-      "trades": 17,
-      "win_rate": 47.1,
-      "avg_return": -0.23,
-      "total_return": -6.0,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 17.1
-    },
-    {
-      "ticker": "BDMS.BK",
-      "name": "BDMS",
-      "trades": 15,
-      "win_rate": 53.3,
-      "avg_return": -0.25,
-      "total_return": -6.1,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 17.5
-    },
-    {
       "ticker": "CPALL.BK",
       "name": "CPALL",
       "trades": 15,
@@ -1665,147 +1742,103 @@
       "avg_hold": 12.6
     },
     {
-      "ticker": "LANNA.BK",
-      "name": "LANNA",
+      "ticker": "BDMS.BK",
+      "name": "BDMS",
       "trades": 16,
-      "win_rate": 37.5,
-      "avg_return": -0.33,
-      "total_return": -6.8,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 17.5
-    },
-    {
-      "ticker": "PLTR",
-      "name": "PLTR",
-      "trades": 36,
-      "win_rate": 44.4,
-      "avg_return": 0.13,
-      "total_return": -6.9,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 6.3
-    },
-    {
-      "ticker": "HD",
-      "name": "HD",
-      "trades": 15,
-      "win_rate": 46.7,
-      "avg_return": -0.33,
-      "total_return": -7.3,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 16.8
-    },
-    {
-      "ticker": "VRTX",
-      "name": "VRTX",
-      "trades": 20,
-      "win_rate": 45.0,
-      "avg_return": -0.19,
-      "total_return": -7.3,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 15.7
-    },
-    {
-      "ticker": "REGN",
-      "name": "REGN",
-      "trades": 20,
       "win_rate": 50.0,
-      "avg_return": -0.16,
-      "total_return": -7.4,
+      "avg_return": -0.34,
+      "total_return": -7.5,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 13.3
+      "avg_hold": 16.7
     },
     {
-      "ticker": "DE",
-      "name": "DE",
+      "ticker": "CBG.BK",
+      "name": "CBG",
       "trades": 22,
-      "win_rate": 50.0,
-      "avg_return": -0.11,
-      "total_return": -7.6,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 13.8
-    },
-    {
-      "ticker": "RBLX",
-      "name": "RBLX",
-      "trades": 27,
-      "win_rate": 44.4,
-      "avg_return": 0.06,
+      "win_rate": 45.5,
+      "avg_return": -0.06,
       "total_return": -7.7,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 6.4
+      "avg_hold": 10.4
     },
     {
-      "ticker": "CPN.BK",
-      "name": "CPN",
-      "trades": 18,
-      "win_rate": 38.9,
-      "avg_return": -0.3,
-      "total_return": -7.8,
+      "ticker": "PATH",
+      "name": "PATH",
+      "trades": 30,
+      "win_rate": 43.3,
+      "avg_return": 0.06,
+      "total_return": -8.0,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 17.4
-    },
-    {
-      "ticker": "RIOT",
-      "name": "RIOT",
-      "trades": 53,
-      "win_rate": 45.3,
-      "avg_return": 0.2,
-      "total_return": -7.9,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 3.4
-    },
-    {
-      "ticker": "CVNA",
-      "name": "CVNA",
-      "trades": 38,
-      "win_rate": 44.7,
-      "avg_return": 0.11,
-      "total_return": -9.0,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 5.6
-    },
-    {
-      "ticker": "SBUX",
-      "name": "SBUX",
-      "trades": 18,
-      "win_rate": 38.9,
-      "avg_return": -0.36,
-      "total_return": -9.9,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 15.9
+      "avg_hold": 6.3
     },
     {
       "ticker": "AH.BK",
       "name": "AH",
       "trades": 18,
       "win_rate": 44.4,
-      "avg_return": -0.39,
-      "total_return": -10.1,
+      "avg_return": -0.28,
+      "total_return": -8.2,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 15.7
+      "avg_hold": 15.9
     },
     {
-      "ticker": "ASML",
-      "name": "ASML",
-      "trades": 30,
-      "win_rate": 50.0,
-      "avg_return": -0.07,
-      "total_return": -10.3,
+      "ticker": "DITTO.BK",
+      "name": "DITTO",
+      "trades": 27,
+      "win_rate": 44.4,
+      "avg_return": -0.0,
+      "total_return": -8.5,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 9.7
+      "avg_hold": 7.3
+    },
+    {
+      "ticker": "ARM",
+      "name": "ARM",
+      "trades": 38,
+      "win_rate": 44.7,
+      "avg_return": 0.11,
+      "total_return": -9.0,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 5.1
+    },
+    {
+      "ticker": "MA",
+      "name": "MA",
+      "trades": 20,
+      "win_rate": 45.0,
+      "avg_return": -0.28,
+      "total_return": -9.1,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 16.0
+    },
+    {
+      "ticker": "LANNA.BK",
+      "name": "LANNA",
+      "trades": 16,
+      "win_rate": 31.2,
+      "avg_return": -0.52,
+      "total_return": -9.6,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 17.8
+    },
+    {
+      "ticker": "ICHI.BK",
+      "name": "ICHI",
+      "trades": 20,
+      "win_rate": 45.0,
+      "avg_return": -0.3,
+      "total_return": -9.9,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 15.5
     },
     {
       "ticker": "MSFT",
@@ -1819,103 +1852,103 @@
       "avg_hold": 13.9
     },
     {
-      "ticker": "DITTO.BK",
-      "name": "DITTO",
-      "trades": 27,
-      "win_rate": 44.4,
-      "avg_return": -0.08,
-      "total_return": -10.4,
+      "ticker": "SNOW",
+      "name": "SNOW",
+      "trades": 26,
+      "win_rate": 46.2,
+      "avg_return": -0.1,
+      "total_return": -10.6,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 7.1
+      "avg_hold": 7.8
     },
     {
-      "ticker": "ACE.BK",
-      "name": "ACE",
-      "trades": 18,
-      "win_rate": 22.2,
-      "avg_return": -0.59,
-      "total_return": -10.8,
+      "ticker": "CK.BK",
+      "name": "CK",
+      "trades": 25,
+      "win_rate": 44.0,
+      "avg_return": -0.12,
+      "total_return": -10.7,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 18.4
+      "avg_hold": 9.6
     },
     {
       "ticker": "ITC.BK",
       "name": "ITC",
       "trades": 24,
       "win_rate": 45.8,
-      "avg_return": -0.23,
-      "total_return": -10.8,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 11.3
-    },
-    {
-      "ticker": "LH.BK",
-      "name": "LH",
-      "trades": 15,
-      "win_rate": 46.7,
-      "avg_return": -0.64,
-      "total_return": -10.9,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 17.5
-    },
-    {
-      "ticker": "NET",
-      "name": "NET",
-      "trades": 37,
-      "win_rate": 43.2,
-      "avg_return": 0.03,
+      "avg_return": -0.24,
       "total_return": -11.1,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 6.6
+      "avg_hold": 11.4
     },
     {
-      "ticker": "OKTA",
-      "name": "OKTA",
-      "trades": 32,
-      "win_rate": 40.6,
-      "avg_return": -0.05,
-      "total_return": -11.1,
+      "ticker": "ACE.BK",
+      "name": "ACE",
+      "trades": 18,
+      "win_rate": 22.2,
+      "avg_return": -0.63,
+      "total_return": -11.5,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 7.7
+      "avg_hold": 18.4
     },
     {
-      "ticker": "CBG.BK",
-      "name": "CBG",
-      "trades": 22,
-      "win_rate": 40.9,
-      "avg_return": -0.25,
-      "total_return": -11.4,
+      "ticker": "CPF.BK",
+      "name": "CPF",
+      "trades": 18,
+      "win_rate": 44.4,
+      "avg_return": -0.52,
+      "total_return": -11.8,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 10.1
-    },
-    {
-      "ticker": "MCD",
-      "name": "MCD",
-      "trades": 17,
-      "win_rate": 47.1,
-      "avg_return": -0.66,
-      "total_return": -12.3,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 17.6
+      "avg_hold": 15.9
     },
     {
       "ticker": "KTC.BK",
       "name": "KTC",
       "trades": 18,
       "win_rate": 38.9,
-      "avg_return": -0.51,
-      "total_return": -12.5,
+      "avg_return": -0.48,
+      "total_return": -12.0,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 12.9
+      "avg_hold": 13.1
+    },
+    {
+      "ticker": "BA",
+      "name": "BA",
+      "trades": 18,
+      "win_rate": 38.9,
+      "avg_return": -0.46,
+      "total_return": -12.2,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 14.2
+    },
+    {
+      "ticker": "PSL.BK",
+      "name": "PSL",
+      "trades": 26,
+      "win_rate": 46.2,
+      "avg_return": -0.2,
+      "total_return": -12.8,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 10.2
+    },
+    {
+      "ticker": "DOHOME.BK",
+      "name": "DOHOME",
+      "trades": 25,
+      "win_rate": 48.0,
+      "avg_return": -0.24,
+      "total_return": -13.0,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 8.2
     },
     {
       "ticker": "NKE",
@@ -1926,7 +1959,7 @@
       "total_return": -13.1,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 14.4
+      "avg_hold": 14.6
     },
     {
       "ticker": "NER.BK",
@@ -1938,17 +1971,6 @@
       "best": 9.5,
       "worst": -7.5,
       "avg_hold": 16.9
-    },
-    {
-      "ticker": "BABA",
-      "name": "BABA",
-      "trades": 25,
-      "win_rate": 44.0,
-      "avg_return": -0.23,
-      "total_return": -13.3,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 8.0
     },
     {
       "ticker": "IIG.BK",
@@ -1973,28 +1995,6 @@
       "avg_hold": 14.8
     },
     {
-      "ticker": "PSL.BK",
-      "name": "PSL",
-      "trades": 25,
-      "win_rate": 48.0,
-      "avg_return": -0.28,
-      "total_return": -13.7,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 11.1
-    },
-    {
-      "ticker": "QBTS",
-      "name": "QBTS",
-      "trades": 56,
-      "win_rate": 44.6,
-      "avg_return": 0.09,
-      "total_return": -13.8,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 2.1
-    },
-    {
       "ticker": "URI",
       "name": "URI",
       "trades": 20,
@@ -2006,15 +2006,15 @@
       "avg_hold": 13.3
     },
     {
-      "ticker": "BAM.BK",
-      "name": "BAM",
-      "trades": 19,
-      "win_rate": 42.1,
-      "avg_return": -0.63,
-      "total_return": -14.5,
+      "ticker": "MDB",
+      "name": "MDB",
+      "trades": 31,
+      "win_rate": 45.2,
+      "avg_return": -0.16,
+      "total_return": -14.3,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 14.4
+      "avg_hold": 6.3
     },
     {
       "ticker": "JMART.BK",
@@ -2028,59 +2028,70 @@
       "avg_hold": 7.2
     },
     {
-      "ticker": "MA",
-      "name": "MA",
-      "trades": 20,
-      "win_rate": 40.0,
-      "avg_return": -0.6,
+      "ticker": "QBTS",
+      "name": "QBTS",
+      "trades": 54,
+      "win_rate": 44.4,
+      "avg_return": 0.06,
       "total_return": -14.8,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 15.8
+      "avg_hold": 2.1
     },
     {
-      "ticker": "PATH",
-      "name": "PATH",
-      "trades": 31,
-      "win_rate": 41.9,
-      "avg_return": -0.18,
+      "ticker": "MC.BK",
+      "name": "MC",
+      "trades": 16,
+      "win_rate": 43.8,
+      "avg_return": -0.89,
+      "total_return": -14.9,
+      "best": 7.27,
+      "worst": -7.5,
+      "avg_hold": 18.2
+    },
+    {
+      "ticker": "LNG",
+      "name": "LNG",
+      "trades": 23,
+      "win_rate": 47.8,
+      "avg_return": -0.46,
       "total_return": -14.9,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 6.2
+      "avg_hold": 13.2
     },
     {
-      "ticker": "CMG",
-      "name": "CMG",
-      "trades": 22,
-      "win_rate": 45.5,
-      "avg_return": -0.42,
+      "ticker": "HENG.BK",
+      "name": "HENG",
+      "trades": 17,
+      "win_rate": 47.1,
+      "avg_return": -0.69,
       "total_return": -15.0,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 9.5
+      "avg_hold": 12.5
     },
     {
-      "ticker": "ARM",
-      "name": "ARM",
-      "trades": 39,
-      "win_rate": 43.6,
-      "avg_return": -0.09,
-      "total_return": -15.8,
+      "ticker": "LH.BK",
+      "name": "LH",
+      "trades": 15,
+      "win_rate": 46.7,
+      "avg_return": -0.96,
+      "total_return": -15.3,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 5.1
+      "avg_hold": 17.2
     },
     {
-      "ticker": "JD",
-      "name": "JD",
-      "trades": 20,
-      "win_rate": 40.0,
-      "avg_return": -0.59,
-      "total_return": -16.5,
+      "ticker": "DE",
+      "name": "DE",
+      "trades": 21,
+      "win_rate": 47.6,
+      "avg_return": -0.57,
+      "total_return": -15.6,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 11.2
+      "avg_hold": 14.2
     },
     {
       "ticker": "HMPRO.BK",
@@ -2102,18 +2113,7 @@
       "total_return": -16.9,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 11.9
-    },
-    {
-      "ticker": "BEC.BK",
-      "name": "BEC",
-      "trades": 13,
-      "win_rate": 38.5,
-      "avg_return": -1.25,
-      "total_return": -17.0,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 14.6
+      "avg_hold": 11.8
     },
     {
       "ticker": "GGC.BK",
@@ -2124,7 +2124,7 @@
       "total_return": -17.0,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 9.2
+      "avg_hold": 8.8
     },
     {
       "ticker": "OR.BK",
@@ -2135,18 +2135,7 @@
       "total_return": -17.1,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 13.3
-    },
-    {
-      "ticker": "PEP",
-      "name": "PEP",
-      "trades": 18,
-      "win_rate": 38.9,
-      "avg_return": -0.86,
-      "total_return": -17.2,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 16.1
+      "avg_hold": 13.2
     },
     {
       "ticker": "TTA.BK",
@@ -2160,26 +2149,15 @@
       "avg_hold": 14.0
     },
     {
-      "ticker": "SNOW",
-      "name": "SNOW",
-      "trades": 27,
-      "win_rate": 44.4,
-      "avg_return": -0.38,
-      "total_return": -17.3,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 7.7
-    },
-    {
-      "ticker": "LNG",
-      "name": "LNG",
-      "trades": 23,
-      "win_rate": 47.8,
-      "avg_return": -0.61,
+      "ticker": "BIDU",
+      "name": "BIDU",
+      "trades": 25,
+      "win_rate": 40.0,
+      "avg_return": -0.47,
       "total_return": -17.7,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 13.3
+      "avg_hold": 8.6
     },
     {
       "ticker": "CLSK",
@@ -2193,6 +2171,28 @@
       "avg_hold": 3.0
     },
     {
+      "ticker": "BCP.BK",
+      "name": "BCP",
+      "trades": 22,
+      "win_rate": 40.9,
+      "avg_return": -0.6,
+      "total_return": -18.2,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 8.8
+    },
+    {
+      "ticker": "PEP",
+      "name": "PEP",
+      "trades": 18,
+      "win_rate": 44.4,
+      "avg_return": -0.92,
+      "total_return": -18.2,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 16.3
+    },
+    {
       "ticker": "AU.BK",
       "name": "AU",
       "trades": 13,
@@ -2202,17 +2202,6 @@
       "best": 9.5,
       "worst": -7.5,
       "avg_hold": 12.8
-    },
-    {
-      "ticker": "BA",
-      "name": "BA",
-      "trades": 19,
-      "win_rate": 36.8,
-      "avg_return": -0.83,
-      "total_return": -18.8,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 13.9
     },
     {
       "ticker": "TEAM",
@@ -2226,37 +2215,26 @@
       "avg_hold": 5.8
     },
     {
-      "ticker": "SAK.BK",
-      "name": "SAK",
-      "trades": 15,
-      "win_rate": 33.3,
-      "avg_return": -1.24,
-      "total_return": -20.0,
+      "ticker": "NVDA",
+      "name": "NVDA",
+      "trades": 22,
+      "win_rate": 45.5,
+      "avg_return": -0.71,
+      "total_return": -19.5,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 15.2
+      "avg_hold": 11.4
     },
     {
-      "ticker": "DOHOME.BK",
-      "name": "DOHOME",
-      "trades": 24,
-      "win_rate": 45.8,
-      "avg_return": -0.65,
-      "total_return": -20.5,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 8.5
-    },
-    {
-      "ticker": "MDB",
-      "name": "MDB",
-      "trades": 32,
-      "win_rate": 43.8,
-      "avg_return": -0.39,
+      "ticker": "BEC.BK",
+      "name": "BEC",
+      "trades": 13,
+      "win_rate": 38.5,
+      "avg_return": -1.59,
       "total_return": -20.7,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 6.3
+      "avg_hold": 14.8
     },
     {
       "ticker": "COST",
@@ -2267,7 +2245,29 @@
       "total_return": -20.7,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 16.8
+      "avg_hold": 16.5
+    },
+    {
+      "ticker": "BABA",
+      "name": "BABA",
+      "trades": 24,
+      "win_rate": 41.7,
+      "avg_return": -0.64,
+      "total_return": -20.9,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 8.2
+    },
+    {
+      "ticker": "SOFI",
+      "name": "SOFI",
+      "trades": 29,
+      "win_rate": 41.4,
+      "avg_return": -0.47,
+      "total_return": -21.0,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 6.4
     },
     {
       "ticker": "UV.BK",
@@ -2292,15 +2292,15 @@
       "avg_hold": 6.6
     },
     {
-      "ticker": "PG",
-      "name": "PG",
-      "trades": 19,
-      "win_rate": 31.6,
-      "avg_return": -1.23,
-      "total_return": -22.8,
+      "ticker": "QCOM",
+      "name": "QCOM",
+      "trades": 27,
+      "win_rate": 48.1,
+      "avg_return": -0.67,
+      "total_return": -22.6,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 18.0
+      "avg_hold": 7.7
     },
     {
       "ticker": "BRI.BK",
@@ -2314,6 +2314,28 @@
       "avg_hold": 13.1
     },
     {
+      "ticker": "PANW",
+      "name": "PANW",
+      "trades": 31,
+      "win_rate": 45.2,
+      "avg_return": -0.54,
+      "total_return": -23.0,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 8.4
+    },
+    {
+      "ticker": "PG",
+      "name": "PG",
+      "trades": 19,
+      "win_rate": 31.6,
+      "avg_return": -1.24,
+      "total_return": -23.0,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 18.1
+    },
+    {
       "ticker": "SLB",
       "name": "SLB",
       "trades": 23,
@@ -2322,7 +2344,29 @@
       "total_return": -23.1,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 11.3
+      "avg_hold": 11.1
+    },
+    {
+      "ticker": "AVGO",
+      "name": "AVGO",
+      "trades": 26,
+      "win_rate": 38.5,
+      "avg_return": -0.7,
+      "total_return": -23.2,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 8.7
+    },
+    {
+      "ticker": "BAM.BK",
+      "name": "BAM",
+      "trades": 19,
+      "win_rate": 42.1,
+      "avg_return": -1.22,
+      "total_return": -23.4,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 14.5
     },
     {
       "ticker": "FTNT",
@@ -2347,28 +2391,6 @@
       "avg_hold": 16.5
     },
     {
-      "ticker": "BIDU",
-      "name": "BIDU",
-      "trades": 26,
-      "win_rate": 38.5,
-      "avg_return": -0.78,
-      "total_return": -24.7,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 8.4
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVDA",
-      "trades": 23,
-      "win_rate": 43.5,
-      "avg_return": -1.0,
-      "total_return": -25.5,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 11.2
-    },
-    {
       "ticker": "AMZN",
       "name": "AMZN",
       "trades": 22,
@@ -2380,15 +2402,26 @@
       "avg_hold": 12.3
     },
     {
-      "ticker": "CHG.BK",
-      "name": "CHG",
+      "ticker": "JD",
+      "name": "JD",
       "trades": 20,
       "win_rate": 35.0,
-      "avg_return": -1.27,
+      "avg_return": -1.18,
+      "total_return": -25.5,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 10.6
+    },
+    {
+      "ticker": "SAK.BK",
+      "name": "SAK",
+      "trades": 16,
+      "win_rate": 31.2,
+      "avg_return": -1.63,
       "total_return": -26.0,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 13.5
+      "avg_hold": 13.7
     },
     {
       "ticker": "MSTR",
@@ -2402,6 +2435,28 @@
       "avg_hold": 4.7
     },
     {
+      "ticker": "NIO",
+      "name": "NIO",
+      "trades": 32,
+      "win_rate": 40.6,
+      "avg_return": -0.59,
+      "total_return": -26.0,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 5.0
+    },
+    {
+      "ticker": "PDD",
+      "name": "PDD",
+      "trades": 18,
+      "win_rate": 38.9,
+      "avg_return": -1.46,
+      "total_return": -26.4,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 13.6
+    },
+    {
       "ticker": "ETN",
       "name": "ETN",
       "trades": 22,
@@ -2411,6 +2466,17 @@
       "best": 9.5,
       "worst": -7.5,
       "avg_hold": 12.0
+    },
+    {
+      "ticker": "TKN.BK",
+      "name": "TKN",
+      "trades": 18,
+      "win_rate": 33.3,
+      "avg_return": -1.52,
+      "total_return": -26.6,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 14.4
     },
     {
       "ticker": "JAS.BK",
@@ -2424,26 +2490,48 @@
       "avg_hold": 9.9
     },
     {
-      "ticker": "SOFI",
-      "name": "SOFI",
+      "ticker": "NFLX",
+      "name": "NFLX",
+      "trades": 18,
+      "win_rate": 38.9,
+      "avg_return": -1.45,
+      "total_return": -26.7,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 10.9
+    },
+    {
+      "ticker": "CHG.BK",
+      "name": "CHG",
+      "trades": 21,
+      "win_rate": 33.3,
+      "avg_return": -1.26,
+      "total_return": -26.8,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 12.9
+    },
+    {
+      "ticker": "COIN",
+      "name": "COIN",
       "trades": 30,
       "win_rate": 40.0,
       "avg_return": -0.7,
       "total_return": -27.0,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 6.3
+      "avg_hold": 5.5
     },
     {
-      "ticker": "BCH.BK",
-      "name": "BCH",
-      "trades": 19,
-      "win_rate": 36.8,
-      "avg_return": -1.49,
-      "total_return": -27.6,
+      "ticker": "UPST",
+      "name": "UPST",
+      "trades": 28,
+      "win_rate": 39.3,
+      "avg_return": -0.82,
+      "total_return": -27.9,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 13.6
+      "avg_hold": 5.0
     },
     {
       "ticker": "RGTI",
@@ -2457,48 +2545,15 @@
       "avg_hold": 2.4
     },
     {
-      "ticker": "QCOM",
-      "name": "QCOM",
-      "trades": 28,
-      "win_rate": 46.4,
-      "avg_return": -0.91,
-      "total_return": -28.4,
+      "ticker": "TOST",
+      "name": "TOST",
+      "trades": 24,
+      "win_rate": 37.5,
+      "avg_return": -1.14,
+      "total_return": -29.4,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 7.6
-    },
-    {
-      "ticker": "AVGO",
-      "name": "AVGO",
-      "trades": 27,
-      "win_rate": 37.0,
-      "avg_return": -0.95,
-      "total_return": -28.9,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 8.6
-    },
-    {
-      "ticker": "PDD",
-      "name": "PDD",
-      "trades": 18,
-      "win_rate": 33.3,
-      "avg_return": -1.77,
-      "total_return": -30.4,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 13.8
-    },
-    {
-      "ticker": "IONQ",
-      "name": "IONQ",
-      "trades": 48,
-      "win_rate": 41.7,
-      "avg_return": -0.42,
-      "total_return": -30.8,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 2.9
+      "avg_hold": 9.4
     },
     {
       "ticker": "SYNEX.BK",
@@ -2512,37 +2567,15 @@
       "avg_hold": 13.3
     },
     {
-      "ticker": "MELI",
-      "name": "MELI",
+      "ticker": "TLI.BK",
+      "name": "TLI",
       "trades": 21,
       "win_rate": 33.3,
-      "avg_return": -1.53,
+      "avg_return": -1.59,
       "total_return": -31.6,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 11.9
-    },
-    {
-      "ticker": "TLI.BK",
-      "name": "TLI",
-      "trades": 23,
-      "win_rate": 34.8,
-      "avg_return": -1.44,
-      "total_return": -31.9,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 12.2
-    },
-    {
-      "ticker": "NFLX",
-      "name": "NFLX",
-      "trades": 19,
-      "win_rate": 36.8,
-      "avg_return": -1.77,
-      "total_return": -32.2,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 10.7
+      "avg_hold": 13.4
     },
     {
       "ticker": "HUMAN.BK",
@@ -2556,59 +2589,26 @@
       "avg_hold": 11.5
     },
     {
-      "ticker": "COIN",
-      "name": "COIN",
-      "trades": 31,
-      "win_rate": 38.7,
-      "avg_return": -0.92,
-      "total_return": -32.4,
+      "ticker": "ISRG",
+      "name": "ISRG",
+      "trades": 16,
+      "win_rate": 31.2,
+      "avg_return": -2.15,
+      "total_return": -32.3,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 5.3
+      "avg_hold": 13.1
     },
     {
-      "ticker": "NIO",
-      "name": "NIO",
-      "trades": 31,
-      "win_rate": 38.7,
-      "avg_return": -0.92,
-      "total_return": -32.4,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 5.3
-    },
-    {
-      "ticker": "PANW",
-      "name": "PANW",
-      "trades": 32,
-      "win_rate": 40.6,
-      "avg_return": -0.96,
-      "total_return": -33.3,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 8.2
-    },
-    {
-      "ticker": "UPST",
-      "name": "UPST",
-      "trades": 29,
-      "win_rate": 37.9,
-      "avg_return": -1.05,
-      "total_return": -33.3,
+      "ticker": "CLS",
+      "name": "CLS",
+      "trades": 42,
+      "win_rate": 40.5,
+      "avg_return": -0.62,
+      "total_return": -33.4,
       "best": 9.5,
       "worst": -7.5,
       "avg_hold": 5.0
-    },
-    {
-      "ticker": "LI",
-      "name": "LI",
-      "trades": 26,
-      "win_rate": 38.5,
-      "avg_return": -1.28,
-      "total_return": -34.1,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 8.7
     },
     {
       "ticker": "VRT",
@@ -2622,26 +2622,15 @@
       "avg_hold": 5.1
     },
     {
-      "ticker": "TOST",
-      "name": "TOST",
-      "trades": 25,
-      "win_rate": 36.0,
-      "avg_return": -1.4,
-      "total_return": -34.7,
+      "ticker": "OKLO",
+      "name": "OKLO",
+      "trades": 53,
+      "win_rate": 41.5,
+      "avg_return": -0.44,
+      "total_return": -34.3,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 9.1
-    },
-    {
-      "ticker": "TKN.BK",
-      "name": "TKN",
-      "trades": 18,
-      "win_rate": 27.8,
-      "avg_return": -2.18,
-      "total_return": -34.9,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 14.1
+      "avg_hold": 2.1
     },
     {
       "ticker": "AAV.BK",
@@ -2655,26 +2644,15 @@
       "avg_hold": 9.1
     },
     {
-      "ticker": "MINT.BK",
-      "name": "MINT",
-      "trades": 19,
-      "win_rate": 31.6,
-      "avg_return": -2.04,
-      "total_return": -35.3,
+      "ticker": "LULU",
+      "name": "LULU",
+      "trades": 17,
+      "win_rate": 29.4,
+      "avg_return": -2.28,
+      "total_return": -35.2,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 13.6
-    },
-    {
-      "ticker": "MTC.BK",
-      "name": "MTC",
-      "trades": 20,
-      "win_rate": 35.0,
-      "avg_return": -1.97,
-      "total_return": -36.2,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 11.8
+      "avg_hold": 10.7
     },
     {
       "ticker": "ADBE",
@@ -2685,51 +2663,51 @@
       "total_return": -36.9,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 14.0
+      "avg_hold": 13.1
     },
     {
-      "ticker": "ISRG",
-      "name": "ISRG",
-      "trades": 17,
-      "win_rate": 29.4,
-      "avg_return": -2.46,
+      "ticker": "LI",
+      "name": "LI",
+      "trades": 26,
+      "win_rate": 38.5,
+      "avg_return": -1.49,
       "total_return": -37.4,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 12.9
+      "avg_hold": 8.6
     },
     {
-      "ticker": "CLS",
-      "name": "CLS",
-      "trades": 43,
-      "win_rate": 39.5,
-      "avg_return": -0.78,
-      "total_return": -38.4,
+      "ticker": "MELI",
+      "name": "MELI",
+      "trades": 20,
+      "win_rate": 30.0,
+      "avg_return": -2.08,
+      "total_return": -37.6,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 5.0
+      "avg_hold": 12.3
     },
     {
-      "ticker": "LULU",
-      "name": "LULU",
-      "trades": 17,
-      "win_rate": 23.5,
-      "avg_return": -2.58,
-      "total_return": -38.4,
+      "ticker": "MTC.BK",
+      "name": "MTC",
+      "trades": 20,
+      "win_rate": 35.0,
+      "avg_return": -2.1,
+      "total_return": -37.9,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 10.5
+      "avg_hold": 11.7
     },
     {
-      "ticker": "OKLO",
-      "name": "OKLO",
-      "trades": 54,
-      "win_rate": 40.7,
-      "avg_return": -0.57,
-      "total_return": -39.2,
+      "ticker": "BCH.BK",
+      "name": "BCH",
+      "trades": 19,
+      "win_rate": 36.8,
+      "avg_return": -2.34,
+      "total_return": -38.3,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 2.1
+      "avg_hold": 13.7
     },
     {
       "ticker": "INTU",
@@ -2754,26 +2732,81 @@
       "avg_hold": 6.6
     },
     {
-      "ticker": "TSLA",
-      "name": "TSLA",
-      "trades": 29,
-      "win_rate": 37.9,
-      "avg_return": -1.57,
+      "ticker": "IONQ",
+      "name": "IONQ",
+      "trades": 48,
+      "win_rate": 39.6,
+      "avg_return": -0.77,
+      "total_return": -41.5,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 2.9
+    },
+    {
+      "ticker": "MINT.BK",
+      "name": "MINT",
+      "trades": 18,
+      "win_rate": 22.2,
+      "avg_return": -2.81,
       "total_return": -42.2,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 8.7
+      "avg_hold": 14.3
+    },
+    {
+      "ticker": "SISB.BK",
+      "name": "SISB",
+      "trades": 16,
+      "win_rate": 25.0,
+      "avg_return": -3.15,
+      "total_return": -42.4,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 10.3
+    },
+    {
+      "ticker": "HUBS",
+      "name": "HUBS",
+      "trades": 27,
+      "win_rate": 33.3,
+      "avg_return": -1.73,
+      "total_return": -42.6,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 5.3
     },
     {
       "ticker": "DKNG",
       "name": "DKNG",
-      "trades": 26,
-      "win_rate": 34.6,
-      "avg_return": -1.83,
-      "total_return": -42.7,
+      "trades": 24,
+      "win_rate": 33.3,
+      "avg_return": -2.07,
+      "total_return": -43.4,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 7.3
+      "avg_hold": 7.8
+    },
+    {
+      "ticker": "SMCI",
+      "name": "SMCI",
+      "trades": 42,
+      "win_rate": 38.1,
+      "avg_return": -1.02,
+      "total_return": -43.7,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 4.0
+    },
+    {
+      "ticker": "ZEN.BK",
+      "name": "ZEN",
+      "trades": 19,
+      "win_rate": 26.3,
+      "avg_return": -2.97,
+      "total_return": -45.5,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 12.7
     },
     {
       "ticker": "BTS.BK",
@@ -2787,37 +2820,26 @@
       "avg_hold": 11.0
     },
     {
-      "ticker": "ZEN.BK",
-      "name": "ZEN",
-      "trades": 19,
-      "win_rate": 21.1,
-      "avg_return": -3.05,
-      "total_return": -46.3,
+      "ticker": "TSLA",
+      "name": "TSLA",
+      "trades": 30,
+      "win_rate": 36.7,
+      "avg_return": -1.77,
+      "total_return": -46.5,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 12.5
+      "avg_hold": 8.5
     },
     {
-      "ticker": "SISB.BK",
-      "name": "SISB",
-      "trades": 17,
-      "win_rate": 23.5,
-      "avg_return": -3.41,
-      "total_return": -46.7,
+      "ticker": "MAJOR.BK",
+      "name": "MAJOR",
+      "trades": 20,
+      "win_rate": 25.0,
+      "avg_return": -2.93,
+      "total_return": -46.8,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 10.1
-    },
-    {
-      "ticker": "HUBS",
-      "name": "HUBS",
-      "trades": 28,
-      "win_rate": 32.1,
-      "avg_return": -1.93,
-      "total_return": -46.9,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 5.3
+      "avg_hold": 11.4
     },
     {
       "ticker": "CHAYO.BK",
@@ -2828,18 +2850,7 @@
       "total_return": -47.9,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 7.4
-    },
-    {
-      "ticker": "MAJOR.BK",
-      "name": "MAJOR",
-      "trades": 19,
-      "win_rate": 21.1,
-      "avg_return": -3.19,
-      "total_return": -47.9,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 11.8
+      "avg_hold": 7.3
     },
     {
       "ticker": "ONON",
@@ -2853,17 +2864,6 @@
       "avg_hold": 8.0
     },
     {
-      "ticker": "SMCI",
-      "name": "SMCI",
-      "trades": 46,
-      "win_rate": 37.0,
-      "avg_return": -1.22,
-      "total_return": -51.2,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 3.7
-    },
-    {
       "ticker": "MARA",
       "name": "MARA",
       "trades": 51,
@@ -2875,6 +2875,17 @@
       "avg_hold": 3.0
     },
     {
+      "ticker": "DUOL",
+      "name": "DUOL",
+      "trades": 30,
+      "win_rate": 30.0,
+      "avg_return": -2.4,
+      "total_return": -56.0,
+      "best": 9.5,
+      "worst": -7.5,
+      "avg_hold": 4.9
+    },
+    {
       "ticker": "XPEV",
       "name": "XPEV",
       "trades": 29,
@@ -2883,7 +2894,7 @@
       "total_return": -56.9,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 6.0
+      "avg_hold": 5.9
     },
     {
       "ticker": "VGI.BK",
@@ -2894,29 +2905,18 @@
       "total_return": -57.4,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 6.4
-    },
-    {
-      "ticker": "DUOL",
-      "name": "DUOL",
-      "trades": 31,
-      "win_rate": 29.0,
-      "avg_return": -2.56,
-      "total_return": -59.3,
-      "best": 9.5,
-      "worst": -7.5,
-      "avg_hold": 4.9
+      "avg_hold": 6.2
     },
     {
       "ticker": "ASTS",
       "name": "ASTS",
-      "trades": 62,
-      "win_rate": 37.1,
-      "avg_return": -1.19,
-      "total_return": -61.4,
+      "trades": 60,
+      "win_rate": 36.7,
+      "avg_return": -1.27,
+      "total_return": -61.9,
       "best": 9.5,
       "worst": -7.5,
-      "avg_hold": 2.1
+      "avg_hold": 2.2
     },
     {
       "ticker": "RS.BK",
