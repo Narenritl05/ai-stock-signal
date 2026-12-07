@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-07 10:41 (เวลาไทย)",
+  "last_run": "2026-12-07 21:34 (เวลาไทย)",
   "signals": {
     "LH.BK": {
       "signal": "STRONG BUY",
@@ -525,15 +525,7 @@
       "signal": "AVOID",
       "score": 8
     },
-    "CRWD": {
-      "signal": "STRONG BUY",
-      "score": 82
-    },
-    "OKTA": {
-      "signal": "STRONG BUY",
-      "score": 82
-    },
-    "ELF": {
+    "DUOL": {
       "signal": "STRONG BUY",
       "score": 82
     },
@@ -541,27 +533,19 @@
       "signal": "STRONG BUY",
       "score": 82
     },
-    "URI": {
-      "signal": "STRONG BUY",
-      "score": 82
-    },
-    "IONQ": {
-      "signal": "STRONG BUY",
-      "score": 81
-    },
-    "RGTI": {
-      "signal": "STRONG BUY",
-      "score": 81
-    },
     "CVNA": {
       "signal": "STRONG BUY",
       "score": 77
     },
-    "DUOL": {
+    "V": {
       "signal": "STRONG BUY",
       "score": 77
     },
-    "A": {
+    "MA": {
+      "signal": "STRONG BUY",
+      "score": 77
+    },
+    "TOST": {
       "signal": "STRONG BUY",
       "score": 77
     },
@@ -573,6 +557,10 @@
       "signal": "STRONG BUY",
       "score": 77
     },
+    "DE": {
+      "signal": "STRONG BUY",
+      "score": 77
+    },
     "LMT": {
       "signal": "STRONG BUY",
       "score": 77
@@ -581,31 +569,35 @@
       "signal": "STRONG BUY",
       "score": 77
     },
-    "QBTS": {
+    "CVX": {
       "signal": "STRONG BUY",
-      "score": 76
+      "score": 77
     },
-    "RIOT": {
+    "CRWD": {
       "signal": "BUY",
       "score": 74
     },
     "NET": {
       "signal": "BUY",
-      "score": 72
+      "score": 74
     },
-    "V": {
+    "ELF": {
+      "signal": "BUY",
+      "score": 74
+    },
+    "PYPL": {
       "signal": "BUY",
       "score": 70
     },
-    "TSLA": {
+    "COP": {
+      "signal": "BUY",
+      "score": 70
+    },
+    "OKTA": {
       "signal": "BUY",
       "score": 69
     },
-    "TOST": {
-      "signal": "BUY",
-      "score": 69
-    },
-    "GE": {
+    "A": {
       "signal": "BUY",
       "score": 69
     },
@@ -613,15 +605,27 @@
       "signal": "BUY",
       "score": 69
     },
-    "SNOW": {
+    "URI": {
+      "signal": "BUY",
+      "score": 69
+    },
+    "LNG": {
+      "signal": "BUY",
+      "score": 69
+    },
+    "SHOP": {
       "signal": "BUY",
       "score": 68
     },
-    "DDOG": {
+    "IONQ": {
       "signal": "BUY",
       "score": 68
     },
-    "ANET": {
+    "QBTS": {
+      "signal": "BUY",
+      "score": 68
+    },
+    "VRTX": {
       "signal": "BUY",
       "score": 68
     },
@@ -629,13 +633,25 @@
       "signal": "BUY",
       "score": 64
     },
-    "ZS": {
+    "RBLX": {
       "signal": "BUY",
       "score": 64
     },
-    "LNG": {
+    "REGN": {
       "signal": "BUY",
       "score": 64
+    },
+    "SNOW": {
+      "signal": "BUY",
+      "score": 63
+    },
+    "META": {
+      "signal": "BUY",
+      "score": 63
+    },
+    "KO": {
+      "signal": "BUY",
+      "score": 63
     },
     "LLY": {
       "signal": "BUY",
@@ -645,43 +661,47 @@
       "signal": "BUY",
       "score": 63
     },
-    "VRTX": {
+    "XOM": {
       "signal": "BUY",
       "score": 63
     },
-    "DE": {
-      "signal": "BUY",
-      "score": 63
-    },
-    "MA": {
+    "GE": {
       "signal": "BUY",
       "score": 62
     },
-    "WDC": {
+    "PDD": {
+      "signal": "BUY",
+      "score": 62
+    },
+    "PLTR": {
       "signal": "BUY",
       "score": 60
     },
-    "RKLB": {
+    "RGTI": {
       "signal": "BUY",
       "score": 60
     },
-    "RBLX": {
+    "TGT": {
       "signal": "WATCH",
       "score": 59
     },
-    "LOW": {
+    "MCD": {
       "signal": "WATCH",
       "score": 59
     },
-    "REGN": {
+    "AAPL": {
       "signal": "WATCH",
-      "score": 59
+      "score": 56
     },
-    "FTNT": {
+    "ZS": {
       "signal": "WATCH",
-      "score": 58
+      "score": 56
     },
-    "KO": {
+    "WMT": {
+      "signal": "WATCH",
+      "score": 56
+    },
+    "SBUX": {
       "signal": "WATCH",
       "score": 56
     },
@@ -689,23 +709,15 @@
       "signal": "WATCH",
       "score": 56
     },
-    "PLTR": {
+    "ANET": {
       "signal": "WATCH",
       "score": 55
     },
-    "CAT": {
+    "HD": {
       "signal": "WATCH",
       "score": 55
     },
-    "AMD": {
-      "signal": "WATCH",
-      "score": 52
-    },
-    "MU": {
-      "signal": "WATCH",
-      "score": 52
-    },
-    "TGT": {
+    "LOW": {
       "signal": "WATCH",
       "score": 51
     },
@@ -713,15 +725,15 @@
       "signal": "WATCH",
       "score": 51
     },
+    "FTNT": {
+      "signal": "WATCH",
+      "score": 50
+    },
     "APP": {
       "signal": "WATCH",
       "score": 48
     },
-    "HD": {
-      "signal": "WATCH",
-      "score": 48
-    },
-    "SBUX": {
+    "GOOGL": {
       "signal": "WATCH",
       "score": 48
     },
@@ -729,11 +741,11 @@
       "signal": "WATCH",
       "score": 48
     },
-    "XOM": {
+    "UNH": {
       "signal": "WATCH",
       "score": 47
     },
-    "MCD": {
+    "COST": {
       "signal": "WATCH",
       "score": 45
     },
@@ -741,71 +753,19 @@
       "signal": "WATCH",
       "score": 45
     },
-    "VRT": {
-      "signal": "AVOID",
-      "score": 44
-    },
-    "STX": {
-      "signal": "AVOID",
-      "score": 44
-    },
-    "ETN": {
-      "signal": "AVOID",
-      "score": 44
-    },
-    "UNH": {
-      "signal": "AVOID",
-      "score": 41
-    },
-    "SHOP": {
+    "DKNG": {
       "signal": "AVOID",
       "score": 40
     },
-    "AVGO": {
-      "signal": "AVOID",
-      "score": 39
-    },
-    "AFRM": {
-      "signal": "AVOID",
-      "score": 39
-    },
-    "GOOGL": {
-      "signal": "AVOID",
-      "score": 39
-    },
-    "KLAC": {
-      "signal": "AVOID",
-      "score": 39
-    },
-    "BA": {
-      "signal": "AVOID",
-      "score": 39
-    },
-    "MRVL": {
+    "DDOG": {
       "signal": "AVOID",
       "score": 38
-    },
-    "TER": {
-      "signal": "AVOID",
-      "score": 38
-    },
-    "COST": {
-      "signal": "AVOID",
-      "score": 38
-    },
-    "INTU": {
-      "signal": "AVOID",
-      "score": 35
-    },
-    "ARM": {
-      "signal": "AVOID",
-      "score": 34
     },
     "ASML": {
       "signal": "AVOID",
       "score": 34
     },
-    "DKNG": {
+    "TEAM": {
       "signal": "AVOID",
       "score": 34
     },
@@ -813,55 +773,31 @@
       "signal": "AVOID",
       "score": 34
     },
-    "SMCI": {
+    "OXY": {
       "signal": "AVOID",
-      "score": 33
+      "score": 34
     },
-    "TSM": {
+    "BABA": {
       "signal": "AVOID",
-      "score": 33
+      "score": 34
     },
-    "LRCX": {
+    "BIDU": {
       "signal": "AVOID",
-      "score": 33
+      "score": 34
     },
-    "HOOD": {
+    "LULU": {
       "signal": "AVOID",
       "score": 33
     },
     "GOOG": {
       "signal": "AVOID",
-      "score": 33
+      "score": 32
     },
-    "INTC": {
-      "signal": "AVOID",
-      "score": 33
-    },
-    "ASTS": {
-      "signal": "AVOID",
-      "score": 33
-    },
-    "GS": {
-      "signal": "AVOID",
-      "score": 33
-    },
-    "QCOM": {
+    "INTU": {
       "signal": "AVOID",
       "score": 32
     },
-    "META": {
-      "signal": "AVOID",
-      "score": 32
-    },
-    "PYPL": {
-      "signal": "AVOID",
-      "score": 32
-    },
-    "CVX": {
-      "signal": "AVOID",
-      "score": 32
-    },
-    "COP": {
+    "RKLB": {
       "signal": "AVOID",
       "score": 32
     },
@@ -869,7 +805,7 @@
       "signal": "AVOID",
       "score": 32
     },
-    "PDD": {
+    "RIOT": {
       "signal": "AVOID",
       "score": 32
     },
@@ -877,13 +813,37 @@
       "signal": "AVOID",
       "score": 32
     },
-    "COIN": {
+    "NOW": {
       "signal": "AVOID",
       "score": 30
     },
-    "ADI": {
+    "AMD": {
       "signal": "AVOID",
-      "score": 27
+      "score": 26
+    },
+    "MU": {
+      "signal": "AVOID",
+      "score": 26
+    },
+    "ARM": {
+      "signal": "AVOID",
+      "score": 26
+    },
+    "SMCI": {
+      "signal": "AVOID",
+      "score": 26
+    },
+    "TSM": {
+      "signal": "AVOID",
+      "score": 26
+    },
+    "LRCX": {
+      "signal": "AVOID",
+      "score": 26
+    },
+    "VRT": {
+      "signal": "AVOID",
+      "score": 26
     },
     "CLS": {
       "signal": "AVOID",
@@ -901,7 +861,27 @@
       "signal": "AVOID",
       "score": 26
     },
+    "HOOD": {
+      "signal": "AVOID",
+      "score": 26
+    },
+    "AFRM": {
+      "signal": "AVOID",
+      "score": 26
+    },
+    "MRVL": {
+      "signal": "AVOID",
+      "score": 26
+    },
+    "INTC": {
+      "signal": "AVOID",
+      "score": 26
+    },
     "ALAB": {
+      "signal": "AVOID",
+      "score": 26
+    },
+    "KLAC": {
       "signal": "AVOID",
       "score": 26
     },
@@ -909,7 +889,31 @@
       "signal": "AVOID",
       "score": 26
     },
+    "TER": {
+      "signal": "AVOID",
+      "score": 26
+    },
+    "WDC": {
+      "signal": "AVOID",
+      "score": 26
+    },
+    "STX": {
+      "signal": "AVOID",
+      "score": 26
+    },
+    "ASTS": {
+      "signal": "AVOID",
+      "score": 26
+    },
     "OKLO": {
+      "signal": "AVOID",
+      "score": 26
+    },
+    "GS": {
+      "signal": "AVOID",
+      "score": 26
+    },
+    "PEP": {
       "signal": "AVOID",
       "score": 26
     },
@@ -921,55 +925,59 @@
       "signal": "AVOID",
       "score": 26
     },
-    "OXY": {
+    "CAT": {
       "signal": "AVOID",
       "score": 26
     },
-    "MARA": {
+    "BA": {
       "signal": "AVOID",
       "score": 26
     },
-    "CLSK": {
+    "ETN": {
       "signal": "AVOID",
       "score": 26
     },
-    "BABA": {
+    "JD": {
       "signal": "AVOID",
       "score": 26
-    },
-    "ORCL": {
-      "signal": "AVOID",
-      "score": 25
     },
     "NVDA": {
       "signal": "AVOID",
       "score": 22
     },
-    "NOW": {
+    "COIN": {
       "signal": "AVOID",
       "score": 22
     },
-    "TEAM": {
+    "MARA": {
       "signal": "AVOID",
       "score": 22
     },
-    "BAC": {
+    "CLSK": {
       "signal": "AVOID",
       "score": 22
-    },
-    "MSTR": {
-      "signal": "AVOID",
-      "score": 21
-    },
-    "AI": {
-      "signal": "AVOID",
-      "score": 21
-    },
-    "PATH": {
-      "signal": "AVOID",
-      "score": 21
     },
     "ONON": {
+      "signal": "AVOID",
+      "score": 20
+    },
+    "ADBE": {
+      "signal": "AVOID",
+      "score": 20
+    },
+    "HUBS": {
+      "signal": "AVOID",
+      "score": 20
+    },
+    "JPM": {
+      "signal": "AVOID",
+      "score": 20
+    },
+    "WFC": {
+      "signal": "AVOID",
+      "score": 20
+    },
+    "XPEV": {
       "signal": "AVOID",
       "score": 20
     },
@@ -977,11 +985,11 @@
       "signal": "AVOID",
       "score": 18
     },
-    "AAPL": {
+    "TXN": {
       "signal": "AVOID",
       "score": 18
     },
-    "TXN": {
+    "AXP": {
       "signal": "AVOID",
       "score": 18
     },
@@ -989,39 +997,39 @@
       "signal": "AVOID",
       "score": 18
     },
-    "WMT": {
-      "signal": "AVOID",
-      "score": 18
-    },
-    "PEP": {
-      "signal": "AVOID",
-      "score": 18
-    },
-    "LULU": {
-      "signal": "AVOID",
-      "score": 18
-    },
-    "MDB": {
+    "MSFT": {
       "signal": "AVOID",
       "score": 16
+    },
+    "CRM": {
+      "signal": "AVOID",
+      "score": 16
+    },
+    "AVGO": {
+      "signal": "AVOID",
+      "score": 12
+    },
+    "QCOM": {
+      "signal": "AVOID",
+      "score": 12
+    },
+    "TSLA": {
+      "signal": "AVOID",
+      "score": 12
     },
     "SOFI": {
       "signal": "AVOID",
       "score": 12
     },
-    "ADBE": {
+    "MDB": {
       "signal": "AVOID",
       "score": 12
     },
-    "HUBS": {
+    "ADI": {
       "signal": "AVOID",
       "score": 12
     },
-    "JPM": {
-      "signal": "AVOID",
-      "score": 12
-    },
-    "WFC": {
+    "BAC": {
       "signal": "AVOID",
       "score": 12
     },
@@ -1029,31 +1037,23 @@
       "signal": "AVOID",
       "score": 12
     },
-    "AXP": {
-      "signal": "AVOID",
-      "score": 12
-    },
     "NKE": {
       "signal": "AVOID",
       "score": 12
     },
-    "JD": {
-      "signal": "AVOID",
-      "score": 12
-    },
-    "XPEV": {
-      "signal": "AVOID",
-      "score": 12
-    },
-    "MSFT": {
+    "MSTR": {
       "signal": "AVOID",
       "score": 8
     },
-    "CRM": {
+    "ORCL": {
       "signal": "AVOID",
       "score": 8
     },
-    "BIDU": {
+    "AI": {
+      "signal": "AVOID",
+      "score": 8
+    },
+    "PATH": {
       "signal": "AVOID",
       "score": 8
     },
