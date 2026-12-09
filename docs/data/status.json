@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09 08:22 (เวลาไทย)",
-  "generated_at_iso": "2026-12-09T08:22:05.196841+07:00",
+  "generated_at": "2026-12-09 20:09 (เวลาไทย)",
+  "generated_at_iso": "2026-12-09T20:09:16.002596+07:00",
   "status": "ok",
   "telegram": "sent",
   "overall": {
     "attempted": 269,
-    "received": 265,
-    "failed": 4,
-    "fetch_fail_ratio": 0.015
+    "received": 258,
+    "failed": 11,
+    "fetch_fail_ratio": 0.041
   },
   "markets": [
     {
@@ -21,17 +21,17 @@
       "failed": 3,
       "fetch_fail_ratio": 0.022,
       "summary": {
-        "strong_buy": 14,
-        "buy": 26,
-        "watch": 27,
-        "avoid": 64
+        "strong_buy": 12,
+        "buy": 23,
+        "watch": 24,
+        "avoid": 72
       },
       "regime": {
         "regime": "NEUTRAL",
-        "breadth": 46.6,
+        "breadth": 43.5,
         "label": "ตลาดไซด์เวย์ — เลือกเฉพาะตัวแข็งแรง",
         "stocks": 131,
-        "uptrend": 61
+        "uptrend": 57
       }
     },
     {
@@ -41,21 +41,21 @@
       "tag": "US",
       "file": "signals_foreign.json",
       "attempted": 135,
-      "received": 134,
-      "failed": 1,
-      "fetch_fail_ratio": 0.007,
+      "received": 127,
+      "failed": 8,
+      "fetch_fail_ratio": 0.059,
       "summary": {
-        "strong_buy": 11,
-        "buy": 22,
-        "watch": 18,
-        "avoid": 83
+        "strong_buy": 10,
+        "buy": 26,
+        "watch": 17,
+        "avoid": 74
       },
       "regime": {
-        "regime": "BEAR",
-        "breadth": 37.3,
-        "label": "ตลาดขาลง — ระวังสัญญาณซื้อ",
-        "stocks": 134,
-        "uptrend": 50
+        "regime": "NEUTRAL",
+        "breadth": 40.9,
+        "label": "ตลาดไซด์เวย์ — เลือกเฉพาะตัวแข็งแรง",
+        "stocks": 127,
+        "uptrend": 52
       }
     }
   ],
