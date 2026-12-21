@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21 23:33 (เวลาไทย)",
-  "generated_at_iso": "2026-12-21T23:33:05.126905+07:00",
+  "generated_at": "2026-12-22 06:23 (เวลาไทย)",
+  "generated_at_iso": "2026-12-22T06:23:47.630539+07:00",
   "status": "ok",
   "telegram": "sent",
   "overall": {
@@ -23,15 +23,15 @@
       "summary": {
         "strong_buy": 1,
         "buy": 27,
-        "watch": 24,
-        "avoid": 79
+        "watch": 25,
+        "avoid": 78
       },
       "regime": {
         "regime": "BEAR",
-        "breadth": 37.4,
+        "breadth": 38.2,
         "label": "ตลาดขาลง — ระวังสัญญาณซื้อ",
         "stocks": 131,
-        "uptrend": 49
+        "uptrend": 50
       }
     },
     {
@@ -45,17 +45,17 @@
       "failed": 1,
       "fetch_fail_ratio": 0.007,
       "summary": {
-        "strong_buy": 11,
-        "buy": 56,
-        "watch": 17,
-        "avoid": 50
+        "strong_buy": 12,
+        "buy": 53,
+        "watch": 26,
+        "avoid": 43
       },
       "regime": {
-        "regime": "NEUTRAL",
-        "breadth": 58.2,
-        "label": "ตลาดไซด์เวย์ — เลือกเฉพาะตัวแข็งแรง",
+        "regime": "BULL",
+        "breadth": 61.2,
+        "label": "ตลาดขาขึ้น (Risk-on)",
         "stocks": 134,
-        "uptrend": 78
+        "uptrend": 82
       }
     }
   ],
