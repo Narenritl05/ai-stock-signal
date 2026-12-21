@@ -37943,6 +37943,40 @@
       "exit_date": null,
       "reason": null,
       "return_pct": null
+    },
+    {
+      "ticker": "HANA.BK",
+      "name": "HANA",
+      "signal": "BUY",
+      "score": 68,
+      "entry_date": "2026-12-21",
+      "entry": 45.1,
+      "stop": 41.94,
+      "target": 49.61,
+      "status": "open",
+      "days": 0,
+      "last_date": "2026-12-21",
+      "exit": null,
+      "exit_date": null,
+      "reason": null,
+      "return_pct": null
+    },
+    {
+      "ticker": "ILM.BK",
+      "name": "ILM",
+      "signal": "BUY",
+      "score": 62,
+      "entry_date": "2026-12-21",
+      "entry": 14.9,
+      "stop": 13.86,
+      "target": 16.39,
+      "status": "open",
+      "days": 0,
+      "last_date": "2026-12-21",
+      "exit": null,
+      "exit_date": null,
+      "reason": null,
+      "return_pct": null
     }
   ]
 }

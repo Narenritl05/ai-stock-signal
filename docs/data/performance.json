@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21 07:52 (เวลาไทย)",
+  "generated_at": "2026-12-21 13:45 (เวลาไทย)",
   "cost_roundtrip_pct": 0.5,
   "summary": {
     "closed": 2118,
-    "open": 114,
+    "open": 116,
     "win_rate": 37.2,
     "avg_return": -1.05,
     "total_return": -100.0,
@@ -12,6 +12,40 @@
     "by_time": 724
   },
   "open_positions": [
+    {
+      "ticker": "HANA.BK",
+      "name": "HANA",
+      "signal": "BUY",
+      "score": 68,
+      "entry_date": "2026-12-21",
+      "entry": 45.1,
+      "stop": 41.94,
+      "target": 49.61,
+      "status": "open",
+      "days": 0,
+      "last_date": "2026-12-21",
+      "exit": null,
+      "exit_date": null,
+      "reason": null,
+      "return_pct": null
+    },
+    {
+      "ticker": "ILM.BK",
+      "name": "ILM",
+      "signal": "BUY",
+      "score": 62,
+      "entry_date": "2026-12-21",
+      "entry": 14.9,
+      "stop": 13.86,
+      "target": 16.39,
+      "status": "open",
+      "days": 0,
+      "last_date": "2026-12-21",
+      "exit": null,
+      "exit_date": null,
+      "reason": null,
+      "return_pct": null
+    },
     {
       "ticker": "GGC.BK",
       "name": "GGC",
