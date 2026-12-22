@@ -38487,6 +38487,40 @@
       "exit_date": null,
       "reason": null,
       "return_pct": null
+    },
+    {
+      "ticker": "M.BK",
+      "name": "M",
+      "signal": "BUY",
+      "score": 62,
+      "entry_date": "2026-12-23",
+      "entry": 20.5,
+      "stop": 19.15,
+      "target": 22.55,
+      "status": "open",
+      "days": 0,
+      "last_date": "2026-12-23",
+      "exit": null,
+      "exit_date": null,
+      "reason": null,
+      "return_pct": null
+    },
+    {
+      "ticker": "BLK",
+      "name": "BLK",
+      "signal": "BUY",
+      "score": 68,
+      "entry_date": "2026-12-23",
+      "entry": 1118.57,
+      "stop": 1061.13,
+      "target": 1230.43,
+      "status": "open",
+      "days": 0,
+      "last_date": "2026-12-23",
+      "exit": null,
+      "exit_date": null,
+      "reason": null,
+      "return_pct": null
     }
   ]
 }
