@@ -1,34 +1,17 @@
 {
-  "generated_at": "2026-12-23 11:30 (เวลาไทย)",
+  "generated_at": "2026-12-23 18:57 (เวลาไทย)",
   "cost_roundtrip_pct": 0.5,
   "summary": {
-    "closed": 2144,
+    "closed": 2145,
     "open": 135,
-    "win_rate": 37.4,
+    "win_rate": 37.3,
     "avg_return": -1.04,
     "total_return": -100.0,
     "by_target": 385,
-    "by_stop": 1020,
+    "by_stop": 1021,
     "by_time": 739
   },
   "open_positions": [
-    {
-      "ticker": "ONEE.BK",
-      "name": "ONEE",
-      "signal": "BUY",
-      "score": 63,
-      "entry_date": "2026-12-23",
-      "entry": 2.9,
-      "stop": 2.82,
-      "target": 3.19,
-      "status": "open",
-      "days": 0,
-      "last_date": "2026-12-23",
-      "exit": null,
-      "exit_date": null,
-      "reason": null,
-      "return_pct": null
-    },
     {
       "ticker": "CVNA",
       "name": "CVNA",
@@ -446,6 +429,23 @@
       "entry": 147.04,
       "stop": 136.75,
       "target": 161.74,
+      "status": "open",
+      "days": 0,
+      "last_date": "2026-12-23",
+      "exit": null,
+      "exit_date": null,
+      "reason": null,
+      "return_pct": null
+    },
+    {
+      "ticker": "LANNA.BK",
+      "name": "LANNA",
+      "signal": "STRONG BUY",
+      "score": 85,
+      "entry_date": "2026-12-23",
+      "entry": 14.9,
+      "stop": 14.55,
+      "target": 16.39,
       "status": "open",
       "days": 0,
       "last_date": "2026-12-23",
@@ -2548,6 +2548,23 @@
       "return_pct": -7.54
     },
     {
+      "ticker": "ONEE.BK",
+      "name": "ONEE",
+      "signal": "BUY",
+      "score": 63,
+      "entry_date": "2026-12-23",
+      "entry": 2.9,
+      "stop": 2.82,
+      "target": 3.19,
+      "status": "closed",
+      "days": 0,
+      "last_date": "2026-12-23",
+      "exit": 2.82,
+      "exit_date": "2026-12-23",
+      "reason": "stop",
+      "return_pct": -3.26
+    },
+    {
       "ticker": "BJC.BK",
       "name": "BJC",
       "signal": "BUY",
@@ -2801,23 +2818,6 @@
       "exit_date": "2026-12-21",
       "reason": "time",
       "return_pct": -0.16
-    },
-    {
-      "ticker": "PSL.BK",
-      "name": "PSL",
-      "signal": "BUY",
-      "score": 63,
-      "entry_date": "2026-12-01",
-      "entry": 8.66,
-      "stop": 8.08,
-      "target": 9.53,
-      "status": "closed",
-      "days": 20,
-      "last_date": "2026-12-21",
-      "exit": 8.56,
-      "exit_date": "2026-12-21",
-      "reason": "time",
-      "return_pct": -1.65
     }
   ]
 }
