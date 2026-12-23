@@ -1,15 +1,23 @@
 {
-  "last_run": "2026-12-23 18:57 (เวลาไทย)",
+  "last_run": "2026-12-24 01:44 (เวลาไทย)",
   "signals": {
-    "LANNA.BK": {
+    "LH.BK": {
       "signal": "STRONG BUY",
-      "score": 85
+      "score": 78
     },
     "KTB.BK": {
       "signal": "STRONG BUY",
       "score": 77
     },
-    "BTS.BK": {
+    "TRUE.BK": {
+      "signal": "STRONG BUY",
+      "score": 77
+    },
+    "LANNA.BK": {
+      "signal": "STRONG BUY",
+      "score": 77
+    },
+    "RCL.BK": {
       "signal": "STRONG BUY",
       "score": 76
     },
@@ -17,29 +25,25 @@
       "signal": "BUY",
       "score": 71
     },
+    "PRM.BK": {
+      "signal": "BUY",
+      "score": 71
+    },
+    "TU.BK": {
+      "signal": "BUY",
+      "score": 70
+    },
     "BA.BK": {
       "signal": "BUY",
       "score": 70
     },
-    "M.BK": {
+    "ILM.BK": {
       "signal": "BUY",
       "score": 70
     },
-    "MC.BK": {
+    "SAPPE.BK": {
       "signal": "BUY",
       "score": 70
-    },
-    "LH.BK": {
-      "signal": "BUY",
-      "score": 69
-    },
-    "TU.BK": {
-      "signal": "BUY",
-      "score": 69
-    },
-    "TQM.BK": {
-      "signal": "BUY",
-      "score": 69
     },
     "KCE.BK": {
       "signal": "BUY",
@@ -49,41 +53,45 @@
       "signal": "BUY",
       "score": 68
     },
-    "RCL.BK": {
-      "signal": "BUY",
-      "score": 68
-    },
     "AH.BK": {
       "signal": "BUY",
       "score": 67
     },
-    "ADVANC.BK": {
+    "IVL.BK": {
       "signal": "BUY",
       "score": 63
     },
-    "KBANK.BK": {
+    "AMATA.BK": {
       "signal": "BUY",
       "score": 63
     },
-    "PTT.BK": {
+    "BCPG.BK": {
       "signal": "BUY",
       "score": 63
     },
-    "SCB.BK": {
+    "CK.BK": {
       "signal": "BUY",
       "score": 63
     },
-    "NER.BK": {
-      "signal": "BUY",
-      "score": 63
-    },
-    "PRM.BK": {
+    "KKP.BK": {
       "signal": "BUY",
       "score": 63
     },
     "PSL.BK": {
       "signal": "BUY",
       "score": 63
+    },
+    "SJWD.BK": {
+      "signal": "BUY",
+      "score": 63
+    },
+    "STA.BK": {
+      "signal": "BUY",
+      "score": 63
+    },
+    "GLOBAL.BK": {
+      "signal": "BUY",
+      "score": 62
     },
     "HMPRO.BK": {
       "signal": "BUY",
@@ -93,11 +101,15 @@
       "signal": "BUY",
       "score": 62
     },
-    "TRUE.BK": {
+    "AP.BK": {
       "signal": "BUY",
       "score": 62
     },
-    "GGC.BK": {
+    "M.BK": {
+      "signal": "BUY",
+      "score": 62
+    },
+    "MC.BK": {
       "signal": "BUY",
       "score": 62
     },
@@ -105,11 +117,35 @@
       "signal": "BUY",
       "score": 62
     },
-    "SAPPE.BK": {
+    "TQM.BK": {
       "signal": "BUY",
       "score": 62
     },
+    "BANPU.BK": {
+      "signal": "WATCH",
+      "score": 57
+    },
+    "ADVANC.BK": {
+      "signal": "WATCH",
+      "score": 56
+    },
     "BEM.BK": {
+      "signal": "WATCH",
+      "score": 56
+    },
+    "CPALL.BK": {
+      "signal": "WATCH",
+      "score": 56
+    },
+    "CPN.BK": {
+      "signal": "WATCH",
+      "score": 56
+    },
+    "GULF.BK": {
+      "signal": "WATCH",
+      "score": 56
+    },
+    "KBANK.BK": {
       "signal": "WATCH",
       "score": 56
     },
@@ -117,15 +153,31 @@
       "signal": "WATCH",
       "score": 56
     },
+    "PTT.BK": {
+      "signal": "WATCH",
+      "score": 56
+    },
+    "SCB.BK": {
+      "signal": "WATCH",
+      "score": 56
+    },
+    "TISCO.BK": {
+      "signal": "WATCH",
+      "score": 56
+    },
     "ACE.BK": {
       "signal": "WATCH",
       "score": 56
     },
-    "AEONTS.BK": {
+    "BAM.BK": {
       "signal": "WATCH",
       "score": 56
     },
-    "CKP.BK": {
+    "BJC.BK": {
+      "signal": "WATCH",
+      "score": 56
+    },
+    "DITTO.BK": {
       "signal": "WATCH",
       "score": 56
     },
@@ -133,59 +185,19 @@
       "signal": "WATCH",
       "score": 56
     },
-    "BCPG.BK": {
-      "signal": "WATCH",
-      "score": 55
-    },
-    "BJC.BK": {
-      "signal": "WATCH",
-      "score": 55
-    },
-    "DELTA.BK": {
-      "signal": "WATCH",
-      "score": 52
-    },
     "CBG.BK": {
       "signal": "WATCH",
       "score": 51
     },
-    "CPALL.BK": {
+    "GGC.BK": {
       "signal": "WATCH",
-      "score": 48
-    },
-    "IVL.BK": {
-      "signal": "WATCH",
-      "score": 48
+      "score": 51
     },
     "OSP.BK": {
       "signal": "WATCH",
       "score": 48
     },
-    "AP.BK": {
-      "signal": "WATCH",
-      "score": 48
-    },
-    "AU.BK": {
-      "signal": "WATCH",
-      "score": 48
-    },
-    "BAM.BK": {
-      "signal": "WATCH",
-      "score": 48
-    },
-    "BTG.BK": {
-      "signal": "WATCH",
-      "score": 48
-    },
-    "CK.BK": {
-      "signal": "WATCH",
-      "score": 48
-    },
-    "ICHI.BK": {
-      "signal": "WATCH",
-      "score": 48
-    },
-    "ILM.BK": {
+    "BEC.BK": {
       "signal": "WATCH",
       "score": 48
     },
@@ -197,11 +209,11 @@
       "signal": "WATCH",
       "score": 48
     },
-    "SIRI.BK": {
+    "NER.BK": {
       "signal": "WATCH",
       "score": 48
     },
-    "SJWD.BK": {
+    "SIRI.BK": {
       "signal": "WATCH",
       "score": 48
     },
@@ -209,23 +221,55 @@
       "signal": "WATCH",
       "score": 48
     },
+    "TKN.BK": {
+      "signal": "WATCH",
+      "score": 48
+    },
+    "DELTA.BK": {
+      "signal": "WATCH",
+      "score": 47
+    },
     "PTTEP.BK": {
       "signal": "WATCH",
       "score": 47
     },
-    "TTB.BK": {
+    "JMT.BK": {
       "signal": "WATCH",
       "score": 47
     },
-    "KKP.BK": {
+    "SPRC.BK": {
       "signal": "WATCH",
       "score": 47
     },
-    "BRI.BK": {
+    "WHAUP.BK": {
+      "signal": "WATCH",
+      "score": 47
+    },
+    "HUMAN.BK": {
+      "signal": "AVOID",
+      "score": 44
+    },
+    "PTTGC.BK": {
       "signal": "AVOID",
       "score": 41
     },
-    "GULF.BK": {
+    "BCP.BK": {
+      "signal": "AVOID",
+      "score": 41
+    },
+    "IRPC.BK": {
+      "signal": "AVOID",
+      "score": 41
+    },
+    "SNNP.BK": {
+      "signal": "AVOID",
+      "score": 41
+    },
+    "BGRIM.BK": {
+      "signal": "AVOID",
+      "score": 40
+    },
+    "COM7.BK": {
       "signal": "AVOID",
       "score": 40
     },
@@ -233,23 +277,15 @@
       "signal": "AVOID",
       "score": 40
     },
-    "AMATA.BK": {
+    "TTB.BK": {
       "signal": "AVOID",
-      "score": 39
+      "score": 40
     },
-    "HUMAN.BK": {
+    "JMART.BK": {
       "signal": "AVOID",
-      "score": 39
+      "score": 40
     },
-    "STA.BK": {
-      "signal": "AVOID",
-      "score": 39
-    },
-    "ZEN.BK": {
-      "signal": "AVOID",
-      "score": 39
-    },
-    "AOT.BK": {
+    "BTS.BK": {
       "signal": "AVOID",
       "score": 34
     },
@@ -261,6 +297,10 @@
       "signal": "AVOID",
       "score": 34
     },
+    "SCGP.BK": {
+      "signal": "AVOID",
+      "score": 34
+    },
     "WHA.BK": {
       "signal": "AVOID",
       "score": 34
@@ -269,27 +309,31 @@
       "signal": "AVOID",
       "score": 34
     },
-    "IIG.BK": {
+    "BRI.BK": {
       "signal": "AVOID",
       "score": 34
     },
-    "IRPC.BK": {
+    "CHAYO.BK": {
       "signal": "AVOID",
       "score": 34
     },
-    "JMT.BK": {
+    "DOHOME.BK": {
+      "signal": "AVOID",
+      "score": 34
+    },
+    "FORTH.BK": {
+      "signal": "AVOID",
+      "score": 34
+    },
+    "ONEE.BK": {
+      "signal": "AVOID",
+      "score": 34
+    },
+    "SINGER.BK": {
       "signal": "AVOID",
       "score": 34
     },
     "SISB.BK": {
-      "signal": "AVOID",
-      "score": 34
-    },
-    "SNNP.BK": {
-      "signal": "AVOID",
-      "score": 34
-    },
-    "STGT.BK": {
       "signal": "AVOID",
       "score": 34
     },
@@ -301,15 +345,23 @@
       "signal": "AVOID",
       "score": 34
     },
-    "SPRC.BK": {
-      "signal": "AVOID",
-      "score": 33
-    },
-    "GLOBAL.BK": {
+    "BH.BK": {
       "signal": "AVOID",
       "score": 32
     },
-    "BEC.BK": {
+    "GPSC.BK": {
+      "signal": "AVOID",
+      "score": 32
+    },
+    "SCC.BK": {
+      "signal": "AVOID",
+      "score": 32
+    },
+    "AEONTS.BK": {
+      "signal": "AVOID",
+      "score": 32
+    },
+    "AU.BK": {
       "signal": "AVOID",
       "score": 32
     },
@@ -317,55 +369,31 @@
       "signal": "AVOID",
       "score": 32
     },
+    "SAK.BK": {
+      "signal": "AVOID",
+      "score": 32
+    },
     "AAV.BK": {
       "signal": "AVOID",
       "score": 30
     },
-    "ORI.BK": {
+    "ICHI.BK": {
       "signal": "AVOID",
       "score": 30
     },
-    "BANPU.BK": {
+    "STGT.BK": {
+      "signal": "AVOID",
+      "score": 30
+    },
+    "TOP.BK": {
+      "signal": "AVOID",
+      "score": 27
+    },
+    "CKP.BK": {
       "signal": "AVOID",
       "score": 26
     },
-    "BH.BK": {
-      "signal": "AVOID",
-      "score": 26
-    },
-    "COM7.BK": {
-      "signal": "AVOID",
-      "score": 26
-    },
-    "CPN.BK": {
-      "signal": "AVOID",
-      "score": 26
-    },
-    "EGCO.BK": {
-      "signal": "AVOID",
-      "score": 26
-    },
-    "GPSC.BK": {
-      "signal": "AVOID",
-      "score": 26
-    },
-    "SCC.BK": {
-      "signal": "AVOID",
-      "score": 26
-    },
-    "TISCO.BK": {
-      "signal": "AVOID",
-      "score": 26
-    },
-    "BCP.BK": {
-      "signal": "AVOID",
-      "score": 26
-    },
-    "DOHOME.BK": {
-      "signal": "AVOID",
-      "score": 26
-    },
-    "FORTH.BK": {
+    "GFPT.BK": {
       "signal": "AVOID",
       "score": 26
     },
@@ -373,15 +401,7 @@
       "signal": "AVOID",
       "score": 26
     },
-    "JMART.BK": {
-      "signal": "AVOID",
-      "score": 26
-    },
     "PTG.BK": {
-      "signal": "AVOID",
-      "score": 26
-    },
-    "SINGER.BK": {
       "signal": "AVOID",
       "score": 26
     },
@@ -393,31 +413,23 @@
       "signal": "AVOID",
       "score": 26
     },
-    "WHAUP.BK": {
+    "TTA.BK": {
       "signal": "AVOID",
       "score": 26
     },
-    "ONEE.BK": {
+    "OR.BK": {
       "signal": "AVOID",
       "score": 25
     },
-    "TLI.BK": {
-      "signal": "AVOID",
-      "score": 24
-    },
-    "PTTGC.BK": {
+    "IIG.BK": {
       "signal": "AVOID",
       "score": 22
     },
-    "CHAYO.BK": {
+    "ORI.BK": {
       "signal": "AVOID",
       "score": 22
     },
-    "TOP.BK": {
-      "signal": "AVOID",
-      "score": 21
-    },
-    "CENTEL.BK": {
+    "AOT.BK": {
       "signal": "AVOID",
       "score": 20
     },
@@ -429,19 +441,11 @@
       "signal": "AVOID",
       "score": 20
     },
-    "OR.BK": {
-      "signal": "AVOID",
-      "score": 20
-    },
     "TIDLOR.BK": {
       "signal": "AVOID",
       "score": 20
     },
-    "QH.BK": {
-      "signal": "AVOID",
-      "score": 20
-    },
-    "TTA.BK": {
+    "ZEN.BK": {
       "signal": "AVOID",
       "score": 20
     },
@@ -449,7 +453,7 @@
       "signal": "AVOID",
       "score": 18
     },
-    "BGRIM.BK": {
+    "EGCO.BK": {
       "signal": "AVOID",
       "score": 18
     },
@@ -457,19 +461,11 @@
       "signal": "AVOID",
       "score": 18
     },
-    "DITTO.BK": {
+    "BTG.BK": {
       "signal": "AVOID",
       "score": 18
     },
     "MEGA.BK": {
-      "signal": "AVOID",
-      "score": 18
-    },
-    "TKN.BK": {
-      "signal": "AVOID",
-      "score": 18
-    },
-    "TOA.BK": {
       "signal": "AVOID",
       "score": 18
     },
@@ -489,7 +485,15 @@
       "signal": "AVOID",
       "score": 16
     },
+    "UV.BK": {
+      "signal": "AVOID",
+      "score": 16
+    },
     "AWC.BK": {
+      "signal": "AVOID",
+      "score": 12
+    },
+    "CENTEL.BK": {
       "signal": "AVOID",
       "score": 12
     },
@@ -501,27 +505,23 @@
       "signal": "AVOID",
       "score": 12
     },
-    "GFPT.BK": {
-      "signal": "AVOID",
-      "score": 12
-    },
     "PLANB.BK": {
       "signal": "AVOID",
       "score": 12
     },
-    "SAK.BK": {
+    "QH.BK": {
       "signal": "AVOID",
       "score": 12
     },
-    "SCGP.BK": {
+    "TOA.BK": {
       "signal": "AVOID",
-      "score": 8
+      "score": 12
     },
     "DCC.BK": {
       "signal": "AVOID",
       "score": 8
     },
-    "UV.BK": {
+    "TLI.BK": {
       "signal": "AVOID",
       "score": 8
     },
@@ -529,11 +529,15 @@
       "signal": "STRONG BUY",
       "score": 82
     },
-    "AMZN": {
+    "NET": {
       "signal": "STRONG BUY",
       "score": 82
     },
-    "DUOL": {
+    "TSLA": {
+      "signal": "STRONG BUY",
+      "score": 82
+    },
+    "AMZN": {
       "signal": "STRONG BUY",
       "score": 82
     },
@@ -545,87 +549,43 @@
       "signal": "STRONG BUY",
       "score": 82
     },
-    "A": {
-      "signal": "STRONG BUY",
-      "score": 82
-    },
     "TMO": {
       "signal": "STRONG BUY",
       "score": 82
     },
-    "ASTS": {
-      "signal": "STRONG BUY",
-      "score": 81
-    },
     "GE": {
+      "signal": "STRONG BUY",
+      "score": 82
+    },
+    "URI": {
+      "signal": "STRONG BUY",
+      "score": 82
+    },
+    "PEP": {
       "signal": "STRONG BUY",
       "score": 77
     },
-    "RKLB": {
+    "RTX": {
       "signal": "STRONG BUY",
-      "score": 76
+      "score": 77
     },
-    "OKLO": {
-      "signal": "STRONG BUY",
-      "score": 76
-    },
-    "XPEV": {
-      "signal": "STRONG BUY",
-      "score": 76
-    },
-    "SHOP": {
+    "DUOL": {
       "signal": "BUY",
-      "score": 72
+      "score": 74
     },
-    "NVDA": {
+    "A": {
       "signal": "BUY",
-      "score": 68
-    },
-    "AMD": {
-      "signal": "BUY",
-      "score": 68
-    },
-    "ARM": {
-      "signal": "BUY",
-      "score": 68
+      "score": 69
     },
     "SMCI": {
       "signal": "BUY",
       "score": 68
     },
-    "TSM": {
-      "signal": "BUY",
-      "score": 68
-    },
-    "ASML": {
-      "signal": "BUY",
-      "score": 68
-    },
-    "QCOM": {
-      "signal": "BUY",
-      "score": 68
-    },
-    "SNOW": {
-      "signal": "BUY",
-      "score": 68
-    },
-    "DDOG": {
-      "signal": "BUY",
-      "score": 68
-    },
-    "VRT": {
-      "signal": "BUY",
-      "score": 68
-    },
-    "CLS": {
-      "signal": "BUY",
-      "score": 68
-    },
-    "TSLA": {
-      "signal": "BUY",
-      "score": 68
-    },
     "NFLX": {
+      "signal": "BUY",
+      "score": 68
+    },
+    "MELI": {
       "signal": "BUY",
       "score": 68
     },
@@ -645,39 +605,7 @@
       "signal": "BUY",
       "score": 68
     },
-    "ORCL": {
-      "signal": "BUY",
-      "score": 68
-    },
-    "MRVL": {
-      "signal": "BUY",
-      "score": 68
-    },
-    "INTC": {
-      "signal": "BUY",
-      "score": 68
-    },
-    "TXN": {
-      "signal": "BUY",
-      "score": 68
-    },
-    "ADI": {
-      "signal": "BUY",
-      "score": 68
-    },
-    "STX": {
-      "signal": "BUY",
-      "score": 68
-    },
-    "IONQ": {
-      "signal": "BUY",
-      "score": 68
-    },
-    "RGTI": {
-      "signal": "BUY",
-      "score": 68
-    },
-    "QBTS": {
+    "MDB": {
       "signal": "BUY",
       "score": 68
     },
@@ -685,7 +613,19 @@
       "signal": "BUY",
       "score": 68
     },
-    "GS": {
+    "WFC": {
+      "signal": "BUY",
+      "score": 68
+    },
+    "V": {
+      "signal": "BUY",
+      "score": 68
+    },
+    "MA": {
+      "signal": "BUY",
+      "score": 68
+    },
+    "TOST": {
       "signal": "BUY",
       "score": 68
     },
@@ -693,7 +633,27 @@
       "signal": "BUY",
       "score": 68
     },
+    "BLK": {
+      "signal": "BUY",
+      "score": 68
+    },
+    "ISRG": {
+      "signal": "BUY",
+      "score": 68
+    },
     "CAT": {
+      "signal": "BUY",
+      "score": 68
+    },
+    "BA": {
+      "signal": "BUY",
+      "score": 68
+    },
+    "LMT": {
+      "signal": "BUY",
+      "score": 68
+    },
+    "HON": {
       "signal": "BUY",
       "score": 68
     },
@@ -701,23 +661,27 @@
       "signal": "BUY",
       "score": 68
     },
-    "URI": {
+    "XOM": {
       "signal": "BUY",
       "score": 68
     },
-    "AVGO": {
+    "CVX": {
       "signal": "BUY",
-      "score": 64
+      "score": 68
+    },
+    "COP": {
+      "signal": "BUY",
+      "score": 68
+    },
+    "SLB": {
+      "signal": "BUY",
+      "score": 68
     },
     "PLTR": {
       "signal": "BUY",
       "score": 64
     },
     "PANW": {
-      "signal": "BUY",
-      "score": 64
-    },
-    "NET": {
       "signal": "BUY",
       "score": 64
     },
@@ -733,23 +697,35 @@
       "signal": "BUY",
       "score": 64
     },
+    "SHOP": {
+      "signal": "BUY",
+      "score": 64
+    },
+    "CVNA": {
+      "signal": "BUY",
+      "score": 64
+    },
     "FTNT": {
       "signal": "BUY",
       "score": 64
     },
-    "MELI": {
+    "SNOW": {
       "signal": "BUY",
       "score": 63
     },
-    "TOST": {
+    "SBUX": {
       "signal": "BUY",
       "score": 63
     },
-    "ISRG": {
+    "PG": {
       "signal": "BUY",
       "score": 63
     },
-    "HON": {
+    "ABBV": {
+      "signal": "BUY",
+      "score": 63
+    },
+    "JD": {
       "signal": "BUY",
       "score": 63
     },
@@ -761,23 +737,39 @@
       "signal": "BUY",
       "score": 63
     },
-    "MU": {
+    "AMD": {
       "signal": "BUY",
       "score": 60
     },
-    "RBLX": {
+    "ARM": {
       "signal": "BUY",
       "score": 60
     },
-    "ALAB": {
+    "QCOM": {
       "signal": "BUY",
       "score": 60
     },
-    "KLAC": {
+    "CLS": {
       "signal": "BUY",
       "score": 60
     },
-    "TER": {
+    "AFRM": {
+      "signal": "BUY",
+      "score": 60
+    },
+    "ORCL": {
+      "signal": "BUY",
+      "score": 60
+    },
+    "MRVL": {
+      "signal": "BUY",
+      "score": 60
+    },
+    "TXN": {
+      "signal": "BUY",
+      "score": 60
+    },
+    "ADI": {
       "signal": "BUY",
       "score": 60
     },
@@ -785,47 +777,51 @@
       "signal": "BUY",
       "score": 60
     },
-    "CVNA": {
-      "signal": "WATCH",
-      "score": 59
+    "STX": {
+      "signal": "BUY",
+      "score": 60
     },
-    "V": {
-      "signal": "WATCH",
-      "score": 56
+    "ASTS": {
+      "signal": "BUY",
+      "score": 60
     },
-    "MA": {
-      "signal": "WATCH",
-      "score": 56
+    "XPEV": {
+      "signal": "BUY",
+      "score": 60
     },
-    "PG": {
-      "signal": "WATCH",
-      "score": 56
-    },
-    "LMT": {
+    "AVGO": {
       "signal": "WATCH",
       "score": 56
     },
-    "RTX": {
+    "RBLX": {
       "signal": "WATCH",
       "score": 56
     },
-    "LNG": {
+    "MCD": {
       "signal": "WATCH",
       "score": 56
     },
-    "NIO": {
+    "CMG": {
       "signal": "WATCH",
       "score": 56
     },
-    "AFRM": {
+    "MU": {
       "signal": "WATCH",
       "score": 55
     },
-    "BA": {
+    "DDOG": {
       "signal": "WATCH",
-      "score": 54
+      "score": 55
     },
-    "COP": {
+    "IONQ": {
+      "signal": "WATCH",
+      "score": 55
+    },
+    "CELH": {
+      "signal": "WATCH",
+      "score": 55
+    },
+    "PYPL": {
       "signal": "WATCH",
       "score": 54
     },
@@ -833,11 +829,7 @@
       "signal": "WATCH",
       "score": 54
     },
-    "LRCX": {
-      "signal": "WATCH",
-      "score": 52
-    },
-    "CRDO": {
+    "SOFI": {
       "signal": "WATCH",
       "score": 52
     },
@@ -845,19 +837,11 @@
       "signal": "WATCH",
       "score": 52
     },
-    "MDB": {
+    "JPM": {
       "signal": "WATCH",
       "score": 52
     },
-    "AMAT": {
-      "signal": "WATCH",
-      "score": 52
-    },
-    "WFC": {
-      "signal": "WATCH",
-      "score": 52
-    },
-    "CLSK": {
+    "OXY": {
       "signal": "WATCH",
       "score": 52
     },
@@ -865,31 +849,71 @@
       "signal": "WATCH",
       "score": 49
     },
-    "BLK": {
+    "DE": {
       "signal": "WATCH",
       "score": 49
     },
-    "MCD": {
+    "RKLB": {
       "signal": "WATCH",
       "score": 48
     },
-    "CELH": {
-      "signal": "WATCH",
-      "score": 48
-    },
-    "REGN": {
-      "signal": "WATCH",
-      "score": 48
-    },
-    "SOFI": {
+    "GS": {
       "signal": "WATCH",
       "score": 47
+    },
+    "NVDA": {
+      "signal": "WATCH",
+      "score": 46
+    },
+    "COIN": {
+      "signal": "WATCH",
+      "score": 46
     },
     "MS": {
       "signal": "WATCH",
-      "score": 47
+      "score": 46
     },
-    "COIN": {
+    "MARA": {
+      "signal": "WATCH",
+      "score": 46
+    },
+    "REGN": {
+      "signal": "WATCH",
+      "score": 45
+    },
+    "TSM": {
+      "signal": "AVOID",
+      "score": 44
+    },
+    "ASML": {
+      "signal": "AVOID",
+      "score": 44
+    },
+    "VRT": {
+      "signal": "AVOID",
+      "score": 44
+    },
+    "INTC": {
+      "signal": "AVOID",
+      "score": 44
+    },
+    "ALAB": {
+      "signal": "AVOID",
+      "score": 44
+    },
+    "OKLO": {
+      "signal": "AVOID",
+      "score": 44
+    },
+    "MSTR": {
+      "signal": "AVOID",
+      "score": 42
+    },
+    "ADBE": {
+      "signal": "AVOID",
+      "score": 41
+    },
+    "INTU": {
       "signal": "AVOID",
       "score": 41
     },
@@ -901,79 +925,83 @@
       "signal": "AVOID",
       "score": 41
     },
-    "MARA": {
+    "BABA": {
       "signal": "AVOID",
       "score": 41
     },
-    "SLB": {
+    "KLAC": {
+      "signal": "AVOID",
+      "score": 39
+    },
+    "QBTS": {
+      "signal": "AVOID",
+      "score": 39
+    },
+    "NIO": {
+      "signal": "AVOID",
+      "score": 39
+    },
+    "CRDO": {
       "signal": "AVOID",
       "score": 38
     },
-    "INTU": {
+    "CLSK": {
       "signal": "AVOID",
-      "score": 34
+      "score": 38
     },
-    "BABA": {
+    "NOW": {
       "signal": "AVOID",
-      "score": 34
+      "score": 37
     },
     "BIDU": {
       "signal": "AVOID",
       "score": 34
     },
-    "PYPL": {
+    "LRCX": {
       "signal": "AVOID",
       "score": 33
     },
-    "XOM": {
+    "AMAT": {
       "signal": "AVOID",
       "score": 33
     },
-    "CVX": {
+    "TER": {
       "signal": "AVOID",
       "score": 33
     },
-    "JD": {
+    "AXP": {
+      "signal": "AVOID",
+      "score": 33
+    },
+    "COST": {
+      "signal": "AVOID",
+      "score": 33
+    },
+    "WMT": {
+      "signal": "AVOID",
+      "score": 33
+    },
+    "MRK": {
+      "signal": "AVOID",
+      "score": 33
+    },
+    "LNG": {
+      "signal": "AVOID",
+      "score": 33
+    },
+    "RGTI": {
       "signal": "AVOID",
       "score": 32
-    },
-    "NOW": {
-      "signal": "AVOID",
-      "score": 30
-    },
-    "MSTR": {
-      "signal": "AVOID",
-      "score": 30
     },
     "AI": {
       "signal": "AVOID",
       "score": 28
     },
-    "AXP": {
-      "signal": "AVOID",
-      "score": 28
-    },
-    "JPM": {
+    "LULU": {
       "signal": "AVOID",
       "score": 27
     },
-    "OXY": {
-      "signal": "AVOID",
-      "score": 27
-    },
-    "SBUX": {
-      "signal": "AVOID",
-      "score": 26
-    },
-    "CMG": {
-      "signal": "AVOID",
-      "score": 26
-    },
-    "PEP": {
-      "signal": "AVOID",
-      "score": 26
-    },
-    "ABBV": {
+    "KO": {
       "signal": "AVOID",
       "score": 26
     },
@@ -981,19 +1009,7 @@
       "signal": "AVOID",
       "score": 26
     },
-    "DE": {
-      "signal": "AVOID",
-      "score": 26
-    },
-    "ADBE": {
-      "signal": "AVOID",
-      "score": 20
-    },
-    "COST": {
-      "signal": "AVOID",
-      "score": 20
-    },
-    "WMT": {
+    "TGT": {
       "signal": "AVOID",
       "score": 20
     },
@@ -1009,19 +1025,11 @@
       "signal": "AVOID",
       "score": 20
     },
-    "KO": {
-      "signal": "AVOID",
-      "score": 20
-    },
-    "LULU": {
-      "signal": "AVOID",
-      "score": 20
-    },
-    "ELF": {
-      "signal": "AVOID",
-      "score": 20
-    },
     "LLY": {
+      "signal": "AVOID",
+      "score": 20
+    },
+    "NVO": {
       "signal": "AVOID",
       "score": 20
     },
@@ -1029,7 +1037,7 @@
       "signal": "AVOID",
       "score": 20
     },
-    "MRK": {
+    "PFE": {
       "signal": "AVOID",
       "score": 20
     },
@@ -1049,17 +1057,9 @@
       "signal": "AVOID",
       "score": 16
     },
-    "PFE": {
+    "ELF": {
       "signal": "AVOID",
-      "score": 16
-    },
-    "TGT": {
-      "signal": "AVOID",
-      "score": 12
-    },
-    "NVO": {
-      "signal": "AVOID",
-      "score": 12
+      "score": 8
     }
   }
 }
