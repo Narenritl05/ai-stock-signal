@@ -36389,13 +36389,13 @@
       "entry": 20.15,
       "stop": 18.85,
       "target": 22.16,
-      "status": "open",
+      "status": "closed",
       "days": 14,
       "last_date": "2026-12-25",
-      "exit": null,
-      "exit_date": null,
-      "reason": null,
-      "return_pct": null
+      "exit": 18.85,
+      "exit_date": "2026-12-25",
+      "reason": "stop",
+      "return_pct": -6.95
     },
     {
       "ticker": "AVGO",
@@ -39228,13 +39228,13 @@
       "entry": 0.99,
       "stop": 0.95,
       "target": 1.09,
-      "status": "open",
+      "status": "closed",
       "days": 0,
       "last_date": "2026-12-25",
-      "exit": null,
-      "exit_date": null,
-      "reason": null,
-      "return_pct": null
+      "exit": 0.95,
+      "exit_date": "2026-12-25",
+      "reason": "stop",
+      "return_pct": -4.54
     }
   ]
 }

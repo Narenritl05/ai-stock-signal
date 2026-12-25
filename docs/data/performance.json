@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-25 11:17 (เวลาไทย)",
+  "generated_at": "2026-12-25 18:42 (เวลาไทย)",
   "cost_roundtrip_pct": 0.5,
   "summary": {
-    "closed": 2160,
-    "open": 148,
-    "win_rate": 37.4,
+    "closed": 2162,
+    "open": 146,
+    "win_rate": 37.3,
     "avg_return": -1.04,
     "total_return": -100.0,
     "by_target": 386,
-    "by_stop": 1027,
+    "by_stop": 1029,
     "by_time": 747
   },
   "open_positions": [
@@ -225,23 +225,6 @@
       "entry": 0.13,
       "stop": 0.12,
       "target": 0.14,
-      "status": "open",
-      "days": 0,
-      "last_date": "2026-12-25",
-      "exit": null,
-      "exit_date": null,
-      "reason": null,
-      "return_pct": null
-    },
-    {
-      "ticker": "BRI.BK",
-      "name": "BRI",
-      "signal": "BUY",
-      "score": 63,
-      "entry_date": "2026-12-25",
-      "entry": 0.99,
-      "stop": 0.95,
-      "target": 1.09,
       "status": "open",
       "days": 0,
       "last_date": "2026-12-25",
@@ -2325,23 +2308,6 @@
       "return_pct": null
     },
     {
-      "ticker": "BGRIM.BK",
-      "name": "BGRIM",
-      "signal": "BUY",
-      "score": 63,
-      "entry_date": "2026-12-11",
-      "entry": 20.15,
-      "stop": 18.85,
-      "target": 22.16,
-      "status": "open",
-      "days": 14,
-      "last_date": "2026-12-25",
-      "exit": null,
-      "exit_date": null,
-      "reason": null,
-      "return_pct": null
-    },
-    {
       "ticker": "REGN",
       "name": "REGN",
       "signal": "BUY",
@@ -2633,6 +2599,23 @@
       "return_pct": 1.98
     },
     {
+      "ticker": "BGRIM.BK",
+      "name": "BGRIM",
+      "signal": "BUY",
+      "score": 63,
+      "entry_date": "2026-12-11",
+      "entry": 20.15,
+      "stop": 18.85,
+      "target": 22.16,
+      "status": "closed",
+      "days": 14,
+      "last_date": "2026-12-25",
+      "exit": 18.85,
+      "exit_date": "2026-12-25",
+      "reason": "stop",
+      "return_pct": -6.95
+    },
+    {
       "ticker": "BCH.BK",
       "name": "BCH",
       "signal": "BUY",
@@ -2699,6 +2682,23 @@
       "exit_date": "2026-12-25",
       "reason": "stop",
       "return_pct": -4.35
+    },
+    {
+      "ticker": "BRI.BK",
+      "name": "BRI",
+      "signal": "BUY",
+      "score": 63,
+      "entry_date": "2026-12-25",
+      "entry": 0.99,
+      "stop": 0.95,
+      "target": 1.09,
+      "status": "closed",
+      "days": 0,
+      "last_date": "2026-12-25",
+      "exit": 0.95,
+      "exit_date": "2026-12-25",
+      "reason": "stop",
+      "return_pct": -4.54
     },
     {
       "ticker": "GULF.BK",
@@ -3005,40 +3005,6 @@
       "exit_date": "2026-12-23",
       "reason": "stop",
       "return_pct": -7.5
-    },
-    {
-      "ticker": "CLSK",
-      "name": "CLSK",
-      "signal": "BUY",
-      "score": 68,
-      "entry_date": "2026-12-19",
-      "entry": 5.4,
-      "stop": 5.02,
-      "target": 5.94,
-      "status": "closed",
-      "days": 4,
-      "last_date": "2026-12-23",
-      "exit": 5.02,
-      "exit_date": "2026-12-23",
-      "reason": "stop",
-      "return_pct": -7.54
-    },
-    {
-      "ticker": "ONEE.BK",
-      "name": "ONEE",
-      "signal": "BUY",
-      "score": 63,
-      "entry_date": "2026-12-23",
-      "entry": 2.9,
-      "stop": 2.82,
-      "target": 3.19,
-      "status": "closed",
-      "days": 0,
-      "last_date": "2026-12-23",
-      "exit": 2.82,
-      "exit_date": "2026-12-23",
-      "reason": "stop",
-      "return_pct": -3.26
     }
   ]
 }
