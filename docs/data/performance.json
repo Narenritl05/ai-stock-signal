@@ -1,34 +1,17 @@
 {
-  "generated_at": "2026-12-29 04:18 (เวลาไทย)",
+  "generated_at": "2026-12-29 10:52 (เวลาไทย)",
   "cost_roundtrip_pct": 0.5,
   "summary": {
-    "closed": 2175,
+    "closed": 2176,
     "open": 145,
     "win_rate": 37.2,
     "avg_return": -1.07,
     "total_return": -100.0,
     "by_target": 386,
-    "by_stop": 1035,
+    "by_stop": 1036,
     "by_time": 754
   },
   "open_positions": [
-    {
-      "ticker": "RS.BK",
-      "name": "RS",
-      "signal": "BUY",
-      "score": 68,
-      "entry_date": "2026-12-29",
-      "entry": 0.13,
-      "stop": 0.12,
-      "target": 0.14,
-      "status": "open",
-      "days": 0,
-      "last_date": "2026-12-29",
-      "exit": null,
-      "exit_date": null,
-      "reason": null,
-      "return_pct": null
-    },
     {
       "ticker": "SJWD.BK",
       "name": "SJWD",
@@ -89,6 +72,23 @@
       "entry": 355.21,
       "stop": 337.76,
       "target": 390.73,
+      "status": "open",
+      "days": 0,
+      "last_date": "2026-12-29",
+      "exit": null,
+      "exit_date": null,
+      "reason": null,
+      "return_pct": null
+    },
+    {
+      "ticker": "OR.BK",
+      "name": "OR",
+      "signal": "BUY",
+      "score": 63,
+      "entry_date": "2026-12-29",
+      "entry": 12.4,
+      "stop": 12.1,
+      "target": 13.64,
       "status": "open",
       "days": 0,
       "last_date": "2026-12-29",
@@ -2582,6 +2582,23 @@
       "return_pct": -7.54
     },
     {
+      "ticker": "RS.BK",
+      "name": "RS",
+      "signal": "BUY",
+      "score": 68,
+      "entry_date": "2026-12-29",
+      "entry": 0.13,
+      "stop": 0.12,
+      "target": 0.14,
+      "status": "closed",
+      "days": 0,
+      "last_date": "2026-12-29",
+      "exit": 0.12,
+      "exit_date": "2026-12-29",
+      "reason": "stop",
+      "return_pct": -8.19
+    },
+    {
       "ticker": "GLOBAL.BK",
       "name": "GLOBAL",
       "signal": "STRONG BUY",
@@ -2971,23 +2988,6 @@
       "exit_date": "2026-12-24",
       "reason": "stop",
       "return_pct": -7.46
-    },
-    {
-      "ticker": "ALAB",
-      "name": "ALAB",
-      "signal": "BUY",
-      "score": 60,
-      "entry_date": "2026-12-23",
-      "entry": 224.49,
-      "stop": 208.78,
-      "target": 246.94,
-      "status": "closed",
-      "days": 1,
-      "last_date": "2026-12-24",
-      "exit": 208.78,
-      "exit_date": "2026-12-24",
-      "reason": "stop",
-      "return_pct": -7.5
     }
   ]
 }
